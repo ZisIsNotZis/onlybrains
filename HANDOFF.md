@@ -1,24 +1,15 @@
-# OnlyBrains 交接
+# OnlyBrains 离线复验
 
-研究已交付，无在途实验，无须继续调用模型。先读 [研究目标](AGENTS.md)、[交流归因](findings/COMMUNICATION.md) 和 [难度与交接](findings/FRONTIER.md)。同伴传话未显示稳定增益，直接拼接的收益不能归因于交流。旧报告中评分器异常和缺失见[重审](findings/LEGACY_RECHECK.md)。
+[获取发布包与快速开始](README.md) · [看板](DASHBOARD.md) · [相邻方法与选择](AGENTS.md#相邻方法与选择)
 
-## 从干净检出复验
+在解压后的根目录运行 README 中的复验命令。脚本从归档重建提示词、核对返回记录与评分，在临时目录清理中间结果，不会覆盖 runs。不要用 Python -O，部分历史检查依赖断言。成功时最后一行为 `Verified checkpoint_audit`。
 
-Python 3.11 或更新版本。重新建立本机虚拟环境，旧环境不可跨目录依赖。以下命令只使用合成实验记录，不发起模型请求。只在全新检出解包，已有 runs 请保留。
+开发者可再运行以下命令检查生成的看板和单元测试。
 
 ```sh
-python3 -m venv .venv
-.venv/bin/python -m pip install requests pytest
-mkdir -p runs/p2/holdout
-tar xzf analysis/holdout-evidence.tar.gz -C runs/p2/holdout
-tar xzf analysis/mechanisms.tar.gz
-tar xzf analysis/checkpoints.tar.gz
-.venv/bin/python scripts/ob_holdout_audit.py | diff analysis/holdout_audit.json -
-.venv/bin/python scripts/ob_handoff_audit.py | diff analysis/handoff_audit.json -
-.venv/bin/python scripts/ob_message.py | diff analysis/message.json -
-.venv/bin/python scripts/ob_focus.py | diff analysis/focus.json -
+.venv/bin/python -m pip install pytest
+.venv/bin/python scripts/ob_dashboard.py | diff -u DASHBOARD.md -
 .venv/bin/python -m pytest -q
 ```
 
-四个 diff 均应无输出。未来另立课题时先选能够区分解释的任务，独立冻结数据、预算、评分与反例。不要覆盖已记录实验。公开版仅含作者自制任务、研究代码、合成记录和必要派生结论。旧基准、个人会话、初期原始资料及部署配置留在本机，旧结论不替代独立复验。公开研究脚本通过 ONLYBRAINS_BASE_URL 与 ONLYBRAINS_API_KEY 从环境取配置，离线复验无需设置。
-
+看板应无差异。如遇校验失败，重新下载同版归档并核对 SHA256SUMS，保留原始文件。不要用重新采样覆盖失败记录。公开范围见[数据说明](DATA.md)。

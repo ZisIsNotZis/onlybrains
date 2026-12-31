@@ -29,14 +29,6 @@
 
 ## 验收和复验
 
-四组新增研究 320 个单元，共 1032 次已记录调用，均无 API 失败或截断。各组独立分析，不能跨任务族加总正确率。部署只识别到 default 别名。结论覆盖静态配置中的条件性收益、失效范围与反例。若同类独立新题在绑定同一批专员输出后不再出现重算退化，或改用分段后长链成功率不升，应重审对应建议。真实工程推广需要专门验证。
+机制证据包共 320 个单元、1032 次已记录调用，均无 API 失败或截断。复杂度开发、十步确认、二十二步分段、规则文档分别为 72/216、144/384、40/240、64/192（单元数/调用数）。两批[交流实验](COMMUNICATION.md)另计 576 次调用。各组独立分析，不能跨任务族加总正确率。部署只识别到 default 别名。结论覆盖静态配置中的条件性收益、失效范围与反例。若同类独立新题在绑定同一批专员输出后不再出现重算退化，或改用分段后长链成功率不升，应重审对应建议。真实工程推广需要专门验证。
 
-在干净检出中解包 analysis/mechanisms.tar.gz 到项目根目录，保留 runs/p2 结构。已有原始记录时不要覆盖。运行以下离线检查，无须发起推理。
-
-```sh
-python scripts/ob_handoff_audit.py | diff analysis/handoff_audit.json -
-PYTHONPATH=scripts python -c 'import ob_confirm_routes as c, ob_blocking as b, ob_complexity as d; print(c.analyze(), b.analyze(), d.analyze())'
-python -m pytest -q
-```
-
-文档实验由 scripts/ob_policy_analyze.py 从记录重算。旧历史大数据本机保留，仅存派生表。独立验证证据另见 analysis/holdout-evidence.tar.gz。
+按[离线复验](../HANDOFF.md)从三个归档重建结果。历史工程任务的原始资料仅在本机保留。

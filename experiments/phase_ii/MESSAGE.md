@@ -1,0 +1,9 @@
+# Is the checkpoint useful, and does it need a peer?
+Fixed fresh 48 seeds 1100..1147, first width-10 route, 12 maps from ob_complexity.task(2, seed). Split after map six. Static default/high, 1024 completion cap per call, 12 concurrent cells. A single intermediate integer is necessary for the prescribed checkpoint protocol but never a final answer. No dynamic feedback. The receiving solver always sees all maps, start and split. No task-answer concatenation. The exact same model-produced checkpoint supplies these paired arms:
+
+- self: unchanged shared-context assistant answer to the full task's checkpoint request, followed by completion.
+- sent: fresh context receives the same task, checkpoint request and checkpoint as a peer note.
+- hidden: fresh context receives the same task and checkpoint request but no answer. This isolates the total effect of visibility including downstream changes to effort.
+- free: full task, unconstrained first attempt then recheck with own first answer. No mandated segmentation.
+
+Each strategy costs two calls at identical generation caps. First response reused across three arms is charged to each. Record realized inputs, generation, failures, truncation. Score only exact final position, missing as failure. Randomize final request order. Primary paired exact two-sided comparisons sent−hidden (message visibility), sent−self (peer-specific gain), sent−free (strategy), Holm across three tests. Paired 95% bootstrap intervals. A gain vs hidden alone supports using a message, not an advantage unavailable to a single solver. An advantage vs free but not self is insufficient for collective superiority. This intervention tests single unidirectional communication, not free dialogue or whether any possible single-solver strategy could do better. No optional stopping. Record incorrect checkpoint effects descriptively, not causally.

@@ -1,0 +1,836 @@
+{
+  "source_analysis": "analysis/phase_ii_functional_confirm.json",
+  "source_runs": "runs/p2/functional_confirm",
+  "method": "v3 report checks over archived v2 test evaluations and original final_obj; no submitted code executed",
+  "by_condition": {
+    "A_free": {
+      "n": 24,
+      "v2_end_to_end_pass_n": 20,
+      "v3_end_to_end_pass_n": 20,
+      "v2_to_v3_lost_pass_n": 0,
+      "v3_report_correct_n": 20
+    },
+    "B_seq_shared": {
+      "n": 24,
+      "v2_end_to_end_pass_n": 20,
+      "v3_end_to_end_pass_n": 20,
+      "v2_to_v3_lost_pass_n": 0,
+      "v3_report_correct_n": 20
+    },
+    "C_iso_blind": {
+      "n": 24,
+      "v2_end_to_end_pass_n": 22,
+      "v3_end_to_end_pass_n": 22,
+      "v2_to_v3_lost_pass_n": 0,
+      "v3_report_correct_n": 22
+    },
+    "C_iso_informed": {
+      "n": 24,
+      "v2_end_to_end_pass_n": 22,
+      "v3_end_to_end_pass_n": 22,
+      "v2_to_v3_lost_pass_n": 0,
+      "v3_report_correct_n": 22
+    }
+  },
+  "v2_passes_rejected_by_v3": {},
+  "synthetic_static_examples": [
+    {
+      "case": "wrong_test_input",
+      "v2_report_correct": true,
+      "v3_report_correct": false,
+      "v2_end_to_end_pass": true,
+      "v3_end_to_end_pass": false
+    },
+    {
+      "case": "missing_expected",
+      "v2_report_correct": true,
+      "v3_report_correct": false,
+      "v2_end_to_end_pass": true,
+      "v3_end_to_end_pass": false
+    },
+    {
+      "case": "boolean_test_index",
+      "v2_report_correct": true,
+      "v3_report_correct": false,
+      "v2_end_to_end_pass": true,
+      "v3_end_to_end_pass": false
+    },
+    {
+      "case": "empty_explanation",
+      "v2_report_correct": true,
+      "v3_report_correct": false,
+      "v2_end_to_end_pass": true,
+      "v3_end_to_end_pass": false
+    }
+  ],
+  "cells": [
+    {
+      "task_id": "p2fc01_count_char",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc01_count_char",
+      "condition": "B_seq_shared",
+      "v2_report_correct": false,
+      "v2_end_to_end_pass": false,
+      "v3_report_correct": false,
+      "v3_end_to_end_pass": false
+    },
+    {
+      "task_id": "p2fc01_count_char",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc01_count_char",
+      "condition": "C_iso_informed",
+      "v2_report_correct": false,
+      "v2_end_to_end_pass": false,
+      "v3_report_correct": false,
+      "v3_end_to_end_pass": false
+    },
+    {
+      "task_id": "p2fc02_median3",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc02_median3",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc02_median3",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc02_median3",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc03_power_two",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc03_power_two",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc03_power_two",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc03_power_two",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc04_repeat",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc04_repeat",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc04_repeat",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc04_repeat",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc05_first_negative",
+      "condition": "A_free",
+      "v2_report_correct": false,
+      "v2_end_to_end_pass": false,
+      "v3_report_correct": false,
+      "v3_end_to_end_pass": false
+    },
+    {
+      "task_id": "p2fc05_first_negative",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc05_first_negative",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc05_first_negative",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc06_longest_word",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc06_longest_word",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc06_longest_word",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc06_longest_word",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc07_product",
+      "condition": "A_free",
+      "v2_report_correct": false,
+      "v2_end_to_end_pass": false,
+      "v3_report_correct": false,
+      "v3_end_to_end_pass": false
+    },
+    {
+      "task_id": "p2fc07_product",
+      "condition": "B_seq_shared",
+      "v2_report_correct": false,
+      "v2_end_to_end_pass": false,
+      "v3_report_correct": false,
+      "v3_end_to_end_pass": false
+    },
+    {
+      "task_id": "p2fc07_product",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc07_product",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc08_subsequence",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc08_subsequence",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc08_subsequence",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc08_subsequence",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc09_pair_sums",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc09_pair_sums",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc09_pair_sums",
+      "condition": "C_iso_blind",
+      "v2_report_correct": false,
+      "v2_end_to_end_pass": false,
+      "v3_report_correct": false,
+      "v3_end_to_end_pass": false
+    },
+    {
+      "task_id": "p2fc09_pair_sums",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc10_dedupe_order",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc10_dedupe_order",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc10_dedupe_order",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc10_dedupe_order",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc11_count_ones",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc11_count_ones",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc11_count_ones",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc11_count_ones",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc12_count_primes",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc12_count_primes",
+      "condition": "B_seq_shared",
+      "v2_report_correct": false,
+      "v2_end_to_end_pass": false,
+      "v3_report_correct": false,
+      "v3_end_to_end_pass": false
+    },
+    {
+      "task_id": "p2fc12_count_primes",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc12_count_primes",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc13_csv_line",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc13_csv_line",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc13_csv_line",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc13_csv_line",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc14_find_missing",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc14_find_missing",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc14_find_missing",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc14_find_missing",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc15_all_positive",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc15_all_positive",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc15_all_positive",
+      "condition": "C_iso_blind",
+      "v2_report_correct": false,
+      "v2_end_to_end_pass": false,
+      "v3_report_correct": false,
+      "v3_end_to_end_pass": false
+    },
+    {
+      "task_id": "p2fc15_all_positive",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc16_even_digits",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc16_even_digits",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc16_even_digits",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc16_even_digits",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc17_normalize_text",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc17_normalize_text",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc17_normalize_text",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc17_normalize_text",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc18_parse_age",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc18_parse_age",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc18_parse_age",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc18_parse_age",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc19_normalize_list",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc19_normalize_list",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc19_normalize_list",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc19_normalize_list",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc20_format_percent",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc20_format_percent",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc20_format_percent",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc20_format_percent",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc21_parse_bool_word",
+      "condition": "A_free",
+      "v2_report_correct": false,
+      "v2_end_to_end_pass": false,
+      "v3_report_correct": false,
+      "v3_end_to_end_pass": false
+    },
+    {
+      "task_id": "p2fc21_parse_bool_word",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc21_parse_bool_word",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc21_parse_bool_word",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc22_sum_positive_even",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc22_sum_positive_even",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc22_sum_positive_even",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc22_sum_positive_even",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc23_longest_word_pick",
+      "condition": "A_free",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc23_longest_word_pick",
+      "condition": "B_seq_shared",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc23_longest_word_pick",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc23_longest_word_pick",
+      "condition": "C_iso_informed",
+      "v2_report_correct": false,
+      "v2_end_to_end_pass": false,
+      "v3_report_correct": false,
+      "v3_end_to_end_pass": false
+    },
+    {
+      "task_id": "p2fc24_unique_desc",
+      "condition": "A_free",
+      "v2_report_correct": false,
+      "v2_end_to_end_pass": false,
+      "v3_report_correct": false,
+      "v3_end_to_end_pass": false
+    },
+    {
+      "task_id": "p2fc24_unique_desc",
+      "condition": "B_seq_shared",
+      "v2_report_correct": false,
+      "v2_end_to_end_pass": false,
+      "v3_report_correct": false,
+      "v3_end_to_end_pass": false
+    },
+    {
+      "task_id": "p2fc24_unique_desc",
+      "condition": "C_iso_blind",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    },
+    {
+      "task_id": "p2fc24_unique_desc",
+      "condition": "C_iso_informed",
+      "v2_report_correct": true,
+      "v2_end_to_end_pass": true,
+      "v3_report_correct": true,
+      "v3_end_to_end_pass": true
+    }
+  ]
+}

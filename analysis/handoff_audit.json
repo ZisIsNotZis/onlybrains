@@ -1,0 +1,45 @@
+{
+  "free": {
+    "two_calls": 7,
+    "final": 7,
+    "mean_tokens_two_calls": 1040.5833333333333,
+    "ruined": 1,
+    "rescued": 1
+  },
+  "integrated": {
+    "two_calls": 23,
+    "final": 8,
+    "mean_tokens_two_calls": 617.8541666666666,
+    "ruined": 19,
+    "rescued": 4,
+    "two_call_vs_free": {
+      "exact": [
+        0.0004024505615234375,
+        18,
+        2
+      ],
+      "ci95": [
+        0.16666666666666666,
+        0.4791666666666667
+      ]
+    }
+  },
+  "packaged": {
+    "two_calls": 30,
+    "final": 30,
+    "mean_tokens_two_calls": 679.75,
+    "ruined": 0,
+    "rescued": 0,
+    "two_call_vs_free": {
+      "exact": [
+        5.647540092468262e-06,
+        25,
+        2
+      ],
+      "ci95": [
+        0.3125,
+        0.6458333333333334
+      ]
+    }
+  }
+}

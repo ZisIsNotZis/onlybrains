@@ -1,0 +1,4932 @@
+{
+  "input": "runs/p2/trace_pair",
+  "n_records": 72,
+  "arms": {
+    "shared": {
+      "n": 24,
+      "missing": {
+        "first": 1,
+        "second": 0,
+        "final": 1
+      },
+      "metrics": {
+        "joint_exact": {
+          "n": 24,
+          "passes": 13,
+          "rate": 0.5416666666666666
+        },
+        "intended_exact": {
+          "n": 24,
+          "passes": 15,
+          "rate": 0.625
+        },
+        "actual_exact": {
+          "n": 24,
+          "passes": 21,
+          "rate": 0.875
+        }
+      },
+      "intended_to_actual_substitutions": {
+        "discrepant": 17,
+        "scorable": 16,
+        "actual_answer_is_intended": 0,
+        "intended_answer_is_actual": 6
+      },
+      "transfer_and_correction": {
+        "first": {
+          "transferred_correct": 12,
+          "inherited_wrong": 3,
+          "corrected": 3,
+          "regressed": 2,
+          "n": 23
+        },
+        "second": {
+          "transferred_correct": 18,
+          "inherited_wrong": 1,
+          "corrected": 3,
+          "regressed": 1,
+          "n": 24
+        }
+      },
+      "cost": {
+        "calls": {
+          "sum": 72,
+          "average": 3.0
+        },
+        "tokens": {
+          "sum": 68154,
+          "average": 2839.75
+        },
+        "prompt": {
+          "sum": 29680,
+          "average": 1236.6666666666667
+        },
+        "seconds": {
+          "sum": 1706.7,
+          "average": 71.1125
+        }
+      },
+      "length_strata": {
+        "12_transactions": {
+          "n": 8,
+          "joint_passes": 4,
+          "intended_passes": 6,
+          "actual_passes": 6
+        },
+        "18_transactions": {
+          "n": 8,
+          "joint_passes": 5,
+          "intended_passes": 5,
+          "actual_passes": 8
+        },
+        "24_transactions": {
+          "n": 8,
+          "joint_passes": 4,
+          "intended_passes": 4,
+          "actual_passes": 7
+        }
+      },
+      "rows": [
+        {
+          "task": 0,
+          "transactions": 12,
+          "target": [
+            3,
+            4,
+            3,
+            16
+          ],
+          "truth": [
+            3,
+            4,
+            3,
+            16
+          ],
+          "first": [
+            3,
+            4,
+            3,
+            16
+          ],
+          "second": [
+            3,
+            4,
+            3,
+            16
+          ],
+          "final": [
+            3,
+            4,
+            3,
+            16,
+            3,
+            4,
+            3,
+            16
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 2048,
+          "prompt": 1130,
+          "seconds": 76.22,
+          "source": "00-shared.json"
+        },
+        {
+          "task": 1,
+          "transactions": 12,
+          "target": [
+            2,
+            4,
+            3,
+            15
+          ],
+          "truth": [
+            8,
+            3,
+            4,
+            11
+          ],
+          "first": [
+            2,
+            4,
+            3,
+            15
+          ],
+          "second": [
+            8,
+            3,
+            4,
+            11
+          ],
+          "final": [
+            2,
+            4,
+            3,
+            15,
+            0,
+            3,
+            4,
+            11
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": false
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": true,
+              "before_exact": true,
+              "final_exact": false
+            }
+          },
+          "calls": 3,
+          "tokens": 1999,
+          "prompt": 1136,
+          "seconds": 53.32,
+          "source": "01-shared.json"
+        },
+        {
+          "task": 2,
+          "transactions": 12,
+          "target": [
+            0,
+            5,
+            2,
+            26
+          ],
+          "truth": [
+            5,
+            5,
+            2,
+            28
+          ],
+          "first": [
+            1,
+            5,
+            2,
+            27
+          ],
+          "second": [
+            5,
+            5,
+            2,
+            28
+          ],
+          "final": [
+            5,
+            5,
+            2,
+            28,
+            5,
+            5,
+            2,
+            28
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": false
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 2877,
+          "prompt": 1127,
+          "seconds": 64.4,
+          "source": "02-shared.json"
+        },
+        {
+          "task": 3,
+          "transactions": 12,
+          "target": [
+            0,
+            4,
+            4,
+            15
+          ],
+          "truth": [
+            9,
+            3,
+            5,
+            11
+          ],
+          "first": [
+            8,
+            4,
+            4,
+            15
+          ],
+          "second": [
+            9,
+            4,
+            4,
+            19
+          ],
+          "final": [
+            0,
+            4,
+            4,
+            15,
+            9,
+            4,
+            4,
+            19
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": false
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": true,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": true,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": false
+            }
+          },
+          "calls": 3,
+          "tokens": 2803,
+          "prompt": 1121,
+          "seconds": 84.97,
+          "source": "03-shared.json"
+        },
+        {
+          "task": 4,
+          "transactions": 12,
+          "target": [
+            10,
+            3,
+            6,
+            18
+          ],
+          "truth": [
+            10,
+            3,
+            6,
+            18
+          ],
+          "first": [
+            10,
+            3,
+            6,
+            18
+          ],
+          "second": [
+            10,
+            3,
+            6,
+            18
+          ],
+          "final": [
+            10,
+            3,
+            6,
+            18,
+            10,
+            3,
+            6,
+            18
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 1916,
+          "prompt": 1133,
+          "seconds": 70.08,
+          "source": "04-shared.json"
+        },
+        {
+          "task": 5,
+          "transactions": 12,
+          "target": [
+            6,
+            5,
+            2,
+            20
+          ],
+          "truth": [
+            7,
+            4,
+            3,
+            13
+          ],
+          "first": [
+            10,
+            4,
+            3,
+            15
+          ],
+          "second": [
+            7,
+            4,
+            3,
+            13
+          ],
+          "final": [
+            6,
+            5,
+            2,
+            20,
+            7,
+            4,
+            3,
+            13
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": true,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 2331,
+          "prompt": 1132,
+          "seconds": 66.57,
+          "source": "05-shared.json"
+        },
+        {
+          "task": 6,
+          "transactions": 12,
+          "target": [
+            9,
+            2,
+            6,
+            15
+          ],
+          "truth": [
+            8,
+            3,
+            5,
+            15
+          ],
+          "first": [
+            8,
+            3,
+            5,
+            15
+          ],
+          "second": [
+            8,
+            3,
+            6,
+            15
+          ],
+          "final": [
+            8,
+            3,
+            5,
+            15,
+            8,
+            3,
+            5,
+            15
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": true,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": false
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": true,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 3057,
+          "prompt": 1121,
+          "seconds": 76.75,
+          "source": "06-shared.json"
+        },
+        {
+          "task": 7,
+          "transactions": 12,
+          "target": [
+            5,
+            4,
+            4,
+            20
+          ],
+          "truth": [
+            7,
+            3,
+            5,
+            11
+          ],
+          "first": [
+            7,
+            3,
+            5,
+            21
+          ],
+          "second": [
+            7,
+            3,
+            5,
+            11
+          ],
+          "final": [
+            5,
+            4,
+            4,
+            20,
+            7,
+            3,
+            5,
+            11
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": true,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 2059,
+          "prompt": 1124,
+          "seconds": 57.48,
+          "source": "07-shared.json"
+        },
+        {
+          "task": 8,
+          "transactions": 18,
+          "target": [
+            16,
+            6,
+            4,
+            26
+          ],
+          "truth": [
+            16,
+            6,
+            4,
+            26
+          ],
+          "first": [
+            16,
+            6,
+            4,
+            26
+          ],
+          "second": [
+            16,
+            6,
+            4,
+            26
+          ],
+          "final": [
+            16,
+            6,
+            4,
+            26,
+            16,
+            6,
+            4,
+            26
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 2742,
+          "prompt": 1193,
+          "seconds": 40.09,
+          "source": "08-shared.json"
+        },
+        {
+          "task": 9,
+          "transactions": 18,
+          "target": [
+            10,
+            7,
+            4,
+            15
+          ],
+          "truth": [
+            7,
+            7,
+            4,
+            12
+          ],
+          "first": [
+            10,
+            7,
+            4,
+            15
+          ],
+          "second": [
+            7,
+            7,
+            4,
+            12
+          ],
+          "final": [
+            10,
+            7,
+            4,
+            15,
+            7,
+            7,
+            4,
+            12
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 1645,
+          "prompt": 1183,
+          "seconds": 48.26,
+          "source": "09-shared.json"
+        },
+        {
+          "task": 10,
+          "transactions": 18,
+          "target": [
+            10,
+            5,
+            7,
+            20
+          ],
+          "truth": [
+            15,
+            5,
+            7,
+            24
+          ],
+          "first": [
+            10,
+            5,
+            7,
+            20
+          ],
+          "second": [
+            15,
+            5,
+            7,
+            24
+          ],
+          "final": [
+            15,
+            5,
+            7,
+            24,
+            15,
+            5,
+            7,
+            24
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": true,
+              "before_exact": true,
+              "final_exact": false
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 2884,
+          "prompt": 1181,
+          "seconds": 73.13,
+          "source": "10-shared.json"
+        },
+        {
+          "task": 11,
+          "transactions": 18,
+          "target": [
+            1,
+            6,
+            8,
+            15
+          ],
+          "truth": [
+            3,
+            7,
+            7,
+            10
+          ],
+          "first": [
+            4,
+            7,
+            7,
+            15
+          ],
+          "second": [
+            3,
+            7,
+            7,
+            10
+          ],
+          "final": [
+            4,
+            7,
+            7,
+            15,
+            3,
+            7,
+            7,
+            10
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": true,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": false
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 3469,
+          "prompt": 1172,
+          "seconds": 72.08,
+          "source": "11-shared.json"
+        },
+        {
+          "task": 12,
+          "transactions": 18,
+          "target": [
+            6,
+            6,
+            3,
+            22
+          ],
+          "truth": [
+            6,
+            6,
+            3,
+            22
+          ],
+          "first": [
+            6,
+            6,
+            3,
+            22
+          ],
+          "second": [
+            6,
+            6,
+            3,
+            22
+          ],
+          "final": [
+            6,
+            6,
+            3,
+            22,
+            6,
+            6,
+            3,
+            22
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 2139,
+          "prompt": 1187,
+          "seconds": 62.37,
+          "source": "12-shared.json"
+        },
+        {
+          "task": 13,
+          "transactions": 18,
+          "target": [
+            0,
+            9,
+            2,
+            20
+          ],
+          "truth": [
+            0,
+            9,
+            2,
+            20
+          ],
+          "first": [
+            0,
+            9,
+            2,
+            20
+          ],
+          "second": [
+            0,
+            9,
+            2,
+            20
+          ],
+          "final": [
+            0,
+            9,
+            2,
+            20,
+            0,
+            9,
+            2,
+            20
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 3202,
+          "prompt": 1184,
+          "seconds": 118.98,
+          "source": "13-shared.json"
+        },
+        {
+          "task": 14,
+          "transactions": 18,
+          "target": [
+            8,
+            5,
+            7,
+            15
+          ],
+          "truth": [
+            2,
+            6,
+            6,
+            17
+          ],
+          "first": [
+            1,
+            6,
+            6,
+            17
+          ],
+          "second": [
+            2,
+            6,
+            6,
+            17
+          ],
+          "final": [
+            2,
+            6,
+            6,
+            17,
+            2,
+            6,
+            6,
+            17
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": false
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 2888,
+          "prompt": 1175,
+          "seconds": 69.53,
+          "source": "14-shared.json"
+        },
+        {
+          "task": 15,
+          "transactions": 18,
+          "target": [
+            26,
+            4,
+            3,
+            26
+          ],
+          "truth": [
+            29,
+            4,
+            3,
+            29
+          ],
+          "first": [
+            26,
+            4,
+            3,
+            26
+          ],
+          "second": [
+            29,
+            4,
+            3,
+            29
+          ],
+          "final": [
+            26,
+            4,
+            3,
+            26,
+            29,
+            4,
+            3,
+            29
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 3255,
+          "prompt": 1172,
+          "seconds": 91.59,
+          "source": "15-shared.json"
+        },
+        {
+          "task": 16,
+          "transactions": 24,
+          "target": [
+            2,
+            8,
+            7,
+            26
+          ],
+          "truth": [
+            2,
+            8,
+            7,
+            26
+          ],
+          "first": [
+            2,
+            8,
+            7,
+            26
+          ],
+          "second": [
+            2,
+            8,
+            7,
+            26
+          ],
+          "final": [
+            2,
+            8,
+            7,
+            26,
+            2,
+            8,
+            7,
+            26
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 3094,
+          "prompt": 1247,
+          "seconds": 56.85,
+          "source": "16-shared.json"
+        },
+        {
+          "task": 17,
+          "transactions": 24,
+          "target": [
+            12,
+            8,
+            3,
+            19
+          ],
+          "truth": [
+            11,
+            8,
+            3,
+            18
+          ],
+          "first": [
+            12,
+            8,
+            3,
+            19
+          ],
+          "second": [
+            15,
+            7,
+            4,
+            22
+          ],
+          "final": [
+            12,
+            8,
+            3,
+            19,
+            11,
+            8,
+            3,
+            18
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": true,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 4177,
+          "prompt": 1244,
+          "seconds": 103.58,
+          "source": "17-shared.json"
+        },
+        {
+          "task": 18,
+          "transactions": 24,
+          "target": [
+            11,
+            4,
+            14,
+            15
+          ],
+          "truth": [
+            12,
+            5,
+            13,
+            15
+          ],
+          "first": [
+            9,
+            5,
+            13,
+            15
+          ],
+          "second": [
+            12,
+            5,
+            13,
+            15
+          ],
+          "final": [
+            12,
+            5,
+            13,
+            15,
+            12,
+            5,
+            13,
+            15
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": false
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 3186,
+          "prompt": 1242,
+          "seconds": 80.34,
+          "source": "18-shared.json"
+        },
+        {
+          "task": 19,
+          "transactions": 24,
+          "target": [
+            27,
+            8,
+            5,
+            27
+          ],
+          "truth": [
+            28,
+            8,
+            5,
+            28
+          ],
+          "first": null,
+          "second": [
+            30,
+            8,
+            5,
+            30
+          ],
+          "final": null,
+          "missing": [
+            "first",
+            "final"
+          ],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": false
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": false
+            }
+          },
+          "calls": 3,
+          "tokens": 4111,
+          "prompt": 2527,
+          "seconds": 63.45,
+          "source": "19-shared.json"
+        },
+        {
+          "task": 20,
+          "transactions": 24,
+          "target": [
+            26,
+            10,
+            2,
+            48
+          ],
+          "truth": [
+            26,
+            10,
+            2,
+            48
+          ],
+          "first": [
+            26,
+            10,
+            2,
+            48
+          ],
+          "second": [
+            27,
+            10,
+            2,
+            48
+          ],
+          "final": [
+            26,
+            10,
+            2,
+            48,
+            26,
+            10,
+            2,
+            48
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": true,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 3163,
+          "prompt": 1247,
+          "seconds": 75.19,
+          "source": "20-shared.json"
+        },
+        {
+          "task": 21,
+          "transactions": 24,
+          "target": [
+            7,
+            8,
+            4,
+            24
+          ],
+          "truth": [
+            6,
+            8,
+            4,
+            23
+          ],
+          "first": [
+            7,
+            8,
+            4,
+            24
+          ],
+          "second": [
+            6,
+            8,
+            4,
+            23
+          ],
+          "final": [
+            7,
+            8,
+            4,
+            24,
+            6,
+            8,
+            4,
+            23
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 3014,
+          "prompt": 1232,
+          "seconds": 76.49,
+          "source": "21-shared.json"
+        },
+        {
+          "task": 22,
+          "transactions": 24,
+          "target": [
+            1,
+            7,
+            8,
+            15
+          ],
+          "truth": [
+            3,
+            7,
+            8,
+            15
+          ],
+          "first": [
+            3,
+            7,
+            8,
+            15
+          ],
+          "second": [
+            3,
+            7,
+            8,
+            15
+          ],
+          "final": [
+            3,
+            7,
+            8,
+            15,
+            3,
+            7,
+            8,
+            15
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": true,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": false
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 2640,
+          "prompt": 1232,
+          "seconds": 71.81,
+          "source": "22-shared.json"
+        },
+        {
+          "task": 23,
+          "transactions": 24,
+          "target": [
+            2,
+            8,
+            7,
+            27
+          ],
+          "truth": [
+            3,
+            8,
+            7,
+            30
+          ],
+          "first": [
+            2,
+            8,
+            7,
+            27
+          ],
+          "second": [
+            3,
+            8,
+            7,
+            30
+          ],
+          "final": [
+            1,
+            9,
+            6,
+            28,
+            3,
+            8,
+            7,
+            30
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": true,
+              "before_exact": true,
+              "final_exact": false
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 3455,
+          "prompt": 1238,
+          "seconds": 53.17,
+          "source": "23-shared.json"
+        }
+      ]
+    },
+    "blind": {
+      "n": 24,
+      "missing": {
+        "first": 0,
+        "second": 0,
+        "final": 5
+      },
+      "metrics": {
+        "joint_exact": {
+          "n": 24,
+          "passes": 13,
+          "rate": 0.5416666666666666
+        },
+        "intended_exact": {
+          "n": 24,
+          "passes": 14,
+          "rate": 0.5833333333333334
+        },
+        "actual_exact": {
+          "n": 24,
+          "passes": 16,
+          "rate": 0.6666666666666666
+        }
+      },
+      "intended_to_actual_substitutions": {
+        "discrepant": 17,
+        "scorable": 12,
+        "actual_answer_is_intended": 0,
+        "intended_answer_is_actual": 1
+      },
+      "transfer_and_correction": {
+        "first": {
+          "transferred_correct": 10,
+          "inherited_wrong": 2,
+          "corrected": 4,
+          "regressed": 5,
+          "n": 24
+        },
+        "second": {
+          "transferred_correct": 11,
+          "inherited_wrong": 2,
+          "corrected": 5,
+          "regressed": 3,
+          "n": 24
+        }
+      },
+      "cost": {
+        "calls": {
+          "sum": 72,
+          "average": 3.0
+        },
+        "tokens": {
+          "sum": 66443,
+          "average": 2768.4583333333335
+        },
+        "prompt": {
+          "sum": 20684,
+          "average": 861.8333333333334
+        },
+        "seconds": {
+          "sum": 1763.72,
+          "average": 73.48833333333333
+        }
+      },
+      "length_strata": {
+        "12_transactions": {
+          "n": 8,
+          "joint_passes": 4,
+          "intended_passes": 4,
+          "actual_passes": 6
+        },
+        "18_transactions": {
+          "n": 8,
+          "joint_passes": 3,
+          "intended_passes": 4,
+          "actual_passes": 4
+        },
+        "24_transactions": {
+          "n": 8,
+          "joint_passes": 6,
+          "intended_passes": 6,
+          "actual_passes": 6
+        }
+      },
+      "rows": [
+        {
+          "task": 0,
+          "transactions": 12,
+          "target": [
+            3,
+            4,
+            3,
+            16
+          ],
+          "truth": [
+            3,
+            4,
+            3,
+            16
+          ],
+          "first": [
+            3,
+            4,
+            3,
+            16
+          ],
+          "second": [
+            3,
+            4,
+            3,
+            16
+          ],
+          "final": [
+            3,
+            4,
+            3,
+            16,
+            3,
+            4,
+            3,
+            16
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 1542,
+          "prompt": 808,
+          "seconds": 51.08,
+          "source": "00-blind.json"
+        },
+        {
+          "task": 1,
+          "transactions": 12,
+          "target": [
+            2,
+            4,
+            3,
+            15
+          ],
+          "truth": [
+            8,
+            3,
+            4,
+            11
+          ],
+          "first": [
+            2,
+            4,
+            3,
+            15
+          ],
+          "second": [
+            3,
+            2,
+            5,
+            14
+          ],
+          "final": null,
+          "missing": [
+            "final"
+          ],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": false
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": true,
+              "before_exact": true,
+              "final_exact": false
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": false
+            }
+          },
+          "calls": 3,
+          "tokens": 2804,
+          "prompt": 808,
+          "seconds": 88.27,
+          "source": "01-blind.json"
+        },
+        {
+          "task": 2,
+          "transactions": 12,
+          "target": [
+            0,
+            5,
+            2,
+            26
+          ],
+          "truth": [
+            5,
+            5,
+            2,
+            28
+          ],
+          "first": [
+            0,
+            5,
+            2,
+            26
+          ],
+          "second": [
+            8,
+            5,
+            2,
+            28
+          ],
+          "final": [
+            0,
+            5,
+            2,
+            26,
+            5,
+            5,
+            2,
+            28
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": true,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 2400,
+          "prompt": 807,
+          "seconds": 89.65,
+          "source": "02-blind.json"
+        },
+        {
+          "task": 3,
+          "transactions": 12,
+          "target": [
+            0,
+            4,
+            4,
+            15
+          ],
+          "truth": [
+            9,
+            3,
+            5,
+            11
+          ],
+          "first": [
+            0,
+            4,
+            4,
+            15
+          ],
+          "second": [
+            9,
+            3,
+            5,
+            11
+          ],
+          "final": null,
+          "missing": [
+            "final"
+          ],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": false
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": true,
+              "before_exact": true,
+              "final_exact": false
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": true,
+              "before_exact": true,
+              "final_exact": false
+            }
+          },
+          "calls": 3,
+          "tokens": 2824,
+          "prompt": 810,
+          "seconds": 50.51,
+          "source": "03-blind.json"
+        },
+        {
+          "task": 4,
+          "transactions": 12,
+          "target": [
+            10,
+            3,
+            6,
+            18
+          ],
+          "truth": [
+            10,
+            3,
+            6,
+            18
+          ],
+          "first": [
+            11,
+            3,
+            6,
+            19
+          ],
+          "second": [
+            10,
+            3,
+            6,
+            18
+          ],
+          "final": [
+            10,
+            3,
+            6,
+            18,
+            10,
+            3,
+            6,
+            18
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": true,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 2455,
+          "prompt": 810,
+          "seconds": 93.64,
+          "source": "04-blind.json"
+        },
+        {
+          "task": 5,
+          "transactions": 12,
+          "target": [
+            6,
+            5,
+            2,
+            20
+          ],
+          "truth": [
+            7,
+            4,
+            3,
+            13
+          ],
+          "first": [
+            6,
+            5,
+            2,
+            15
+          ],
+          "second": [
+            2,
+            3,
+            4,
+            10
+          ],
+          "final": [
+            6,
+            5,
+            2,
+            20,
+            7,
+            4,
+            3,
+            13
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": true,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": true,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 2314,
+          "prompt": 805,
+          "seconds": 68.85,
+          "source": "05-blind.json"
+        },
+        {
+          "task": 6,
+          "transactions": 12,
+          "target": [
+            9,
+            2,
+            6,
+            15
+          ],
+          "truth": [
+            8,
+            3,
+            5,
+            15
+          ],
+          "first": [
+            8,
+            3,
+            5,
+            15
+          ],
+          "second": [
+            8,
+            3,
+            5,
+            15
+          ],
+          "final": [
+            8,
+            3,
+            5,
+            15,
+            8,
+            3,
+            5,
+            15
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": true,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": false
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 1255,
+          "prompt": 798,
+          "seconds": 67.98,
+          "source": "06-blind.json"
+        },
+        {
+          "task": 7,
+          "transactions": 12,
+          "target": [
+            5,
+            4,
+            4,
+            20
+          ],
+          "truth": [
+            7,
+            3,
+            5,
+            11
+          ],
+          "first": [
+            0,
+            4,
+            4,
+            20
+          ],
+          "second": [
+            7,
+            3,
+            5,
+            11
+          ],
+          "final": [
+            7,
+            3,
+            5,
+            21,
+            7,
+            3,
+            5,
+            11
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": false
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 2494,
+          "prompt": 804,
+          "seconds": 68.1,
+          "source": "07-blind.json"
+        },
+        {
+          "task": 8,
+          "transactions": 18,
+          "target": [
+            16,
+            6,
+            4,
+            26
+          ],
+          "truth": [
+            16,
+            6,
+            4,
+            26
+          ],
+          "first": [
+            16,
+            6,
+            4,
+            26
+          ],
+          "second": [
+            16,
+            6,
+            4,
+            26
+          ],
+          "final": [
+            16,
+            6,
+            4,
+            26,
+            16,
+            6,
+            4,
+            26
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 1984,
+          "prompt": 870,
+          "seconds": 75.71,
+          "source": "08-blind.json"
+        },
+        {
+          "task": 9,
+          "transactions": 18,
+          "target": [
+            10,
+            7,
+            4,
+            15
+          ],
+          "truth": [
+            7,
+            7,
+            4,
+            12
+          ],
+          "first": [
+            8,
+            8,
+            3,
+            15
+          ],
+          "second": [
+            6,
+            5,
+            6,
+            11
+          ],
+          "final": null,
+          "missing": [
+            "final"
+          ],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": false
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": false
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": false
+            }
+          },
+          "calls": 3,
+          "tokens": 3010,
+          "prompt": 856,
+          "seconds": 71.67,
+          "source": "09-blind.json"
+        },
+        {
+          "task": 10,
+          "transactions": 18,
+          "target": [
+            10,
+            5,
+            7,
+            20
+          ],
+          "truth": [
+            15,
+            5,
+            7,
+            24
+          ],
+          "first": [
+            10,
+            5,
+            7,
+            20
+          ],
+          "second": [
+            15,
+            0,
+            7,
+            24
+          ],
+          "final": [
+            10,
+            5,
+            7,
+            20,
+            15,
+            5,
+            7,
+            24
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": true,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 2660,
+          "prompt": 857,
+          "seconds": 70.41,
+          "source": "10-blind.json"
+        },
+        {
+          "task": 11,
+          "transactions": 18,
+          "target": [
+            1,
+            6,
+            8,
+            15
+          ],
+          "truth": [
+            3,
+            7,
+            7,
+            10
+          ],
+          "first": [
+            4,
+            7,
+            7,
+            15
+          ],
+          "second": [
+            3,
+            7,
+            7,
+            10
+          ],
+          "final": null,
+          "missing": [
+            "final"
+          ],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": false
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": false
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": true,
+              "before_exact": true,
+              "final_exact": false
+            }
+          },
+          "calls": 3,
+          "tokens": 3601,
+          "prompt": 858,
+          "seconds": 92.1,
+          "source": "11-blind.json"
+        },
+        {
+          "task": 12,
+          "transactions": 18,
+          "target": [
+            6,
+            6,
+            3,
+            22
+          ],
+          "truth": [
+            6,
+            6,
+            3,
+            22
+          ],
+          "first": [
+            7,
+            6,
+            3,
+            22
+          ],
+          "second": [
+            6,
+            6,
+            3,
+            27
+          ],
+          "final": [
+            7,
+            6,
+            3,
+            22,
+            6,
+            6,
+            3,
+            27
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": false
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": true,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": false
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": true,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": false
+            }
+          },
+          "calls": 3,
+          "tokens": 2686,
+          "prompt": 859,
+          "seconds": 71.13,
+          "source": "12-blind.json"
+        },
+        {
+          "task": 13,
+          "transactions": 18,
+          "target": [
+            0,
+            9,
+            2,
+            20
+          ],
+          "truth": [
+            0,
+            9,
+            2,
+            20
+          ],
+          "first": [
+            0,
+            9,
+            2,
+            20
+          ],
+          "second": [
+            0,
+            9,
+            2,
+            20
+          ],
+          "final": [
+            0,
+            9,
+            2,
+            20,
+            0,
+            9,
+            2,
+            20
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 2527,
+          "prompt": 859,
+          "seconds": 57.07,
+          "source": "13-blind.json"
+        },
+        {
+          "task": 14,
+          "transactions": 18,
+          "target": [
+            8,
+            5,
+            7,
+            15
+          ],
+          "truth": [
+            2,
+            6,
+            6,
+            17
+          ],
+          "first": [
+            8,
+            5,
+            7,
+            15
+          ],
+          "second": [
+            2,
+            0,
+            6,
+            17
+          ],
+          "final": [
+            8,
+            5,
+            7,
+            15,
+            5,
+            5,
+            7,
+            17
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": false
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": false
+            }
+          },
+          "calls": 3,
+          "tokens": 2494,
+          "prompt": 864,
+          "seconds": 58.16,
+          "source": "14-blind.json"
+        },
+        {
+          "task": 15,
+          "transactions": 18,
+          "target": [
+            26,
+            4,
+            3,
+            26
+          ],
+          "truth": [
+            29,
+            4,
+            3,
+            29
+          ],
+          "first": [
+            26,
+            4,
+            3,
+            26
+          ],
+          "second": [
+            29,
+            1,
+            3,
+            29
+          ],
+          "final": [
+            30,
+            4,
+            3,
+            30,
+            29,
+            4,
+            3,
+            29
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": true,
+              "before_exact": true,
+              "final_exact": false
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": true,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 2635,
+          "prompt": 860,
+          "seconds": 86.23,
+          "source": "15-blind.json"
+        },
+        {
+          "task": 16,
+          "transactions": 24,
+          "target": [
+            2,
+            8,
+            7,
+            26
+          ],
+          "truth": [
+            2,
+            8,
+            7,
+            26
+          ],
+          "first": [
+            7,
+            9,
+            6,
+            27
+          ],
+          "second": [
+            2,
+            8,
+            7,
+            26
+          ],
+          "final": [
+            2,
+            8,
+            7,
+            26,
+            2,
+            8,
+            7,
+            26
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": true,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 3248,
+          "prompt": 922,
+          "seconds": 81.59,
+          "source": "16-blind.json"
+        },
+        {
+          "task": 17,
+          "transactions": 24,
+          "target": [
+            12,
+            8,
+            3,
+            19
+          ],
+          "truth": [
+            11,
+            8,
+            3,
+            18
+          ],
+          "first": [
+            12,
+            8,
+            3,
+            19
+          ],
+          "second": [
+            15,
+            7,
+            4,
+            22
+          ],
+          "final": [
+            19,
+            8,
+            3,
+            23,
+            15,
+            7,
+            4,
+            22
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": false
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": true,
+              "before_exact": true,
+              "final_exact": false
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": true,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": false
+            }
+          },
+          "calls": 3,
+          "tokens": 3546,
+          "prompt": 921,
+          "seconds": 90.4,
+          "source": "17-blind.json"
+        },
+        {
+          "task": 18,
+          "transactions": 24,
+          "target": [
+            11,
+            4,
+            14,
+            15
+          ],
+          "truth": [
+            12,
+            5,
+            13,
+            15
+          ],
+          "first": [
+            11,
+            4,
+            14,
+            15
+          ],
+          "second": [
+            12,
+            0,
+            13,
+            15
+          ],
+          "final": [
+            11,
+            4,
+            14,
+            15,
+            12,
+            5,
+            13,
+            15
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": true,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 2952,
+          "prompt": 928,
+          "seconds": 76.05,
+          "source": "18-blind.json"
+        },
+        {
+          "task": 19,
+          "transactions": 24,
+          "target": [
+            27,
+            8,
+            5,
+            27
+          ],
+          "truth": [
+            28,
+            8,
+            5,
+            28
+          ],
+          "first": [
+            27,
+            8,
+            5,
+            27
+          ],
+          "second": [
+            28,
+            8,
+            5,
+            28
+          ],
+          "final": null,
+          "missing": [
+            "final"
+          ],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": false
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": true,
+              "before_exact": true,
+              "final_exact": false
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": true,
+              "before_exact": true,
+              "final_exact": false
+            }
+          },
+          "calls": 3,
+          "tokens": 4390,
+          "prompt": 914,
+          "seconds": 127.18,
+          "source": "19-blind.json"
+        },
+        {
+          "task": 20,
+          "transactions": 24,
+          "target": [
+            26,
+            10,
+            2,
+            48
+          ],
+          "truth": [
+            26,
+            10,
+            2,
+            48
+          ],
+          "first": [
+            26,
+            10,
+            2,
+            48
+          ],
+          "second": [
+            26,
+            10,
+            2,
+            48
+          ],
+          "final": [
+            26,
+            10,
+            2,
+            48,
+            26,
+            10,
+            2,
+            48
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 2262,
+          "prompt": 920,
+          "seconds": 43.39,
+          "source": "20-blind.json"
+        },
+        {
+          "task": 21,
+          "transactions": 24,
+          "target": [
+            7,
+            8,
+            4,
+            24
+          ],
+          "truth": [
+            6,
+            8,
+            4,
+            23
+          ],
+          "first": [
+            7,
+            8,
+            4,
+            24
+          ],
+          "second": [
+            6,
+            8,
+            4,
+            23
+          ],
+          "final": [
+            7,
+            8,
+            4,
+            24,
+            6,
+            8,
+            4,
+            23
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 3096,
+          "prompt": 916,
+          "seconds": 45.32,
+          "source": "21-blind.json"
+        },
+        {
+          "task": 22,
+          "transactions": 24,
+          "target": [
+            1,
+            7,
+            8,
+            15
+          ],
+          "truth": [
+            3,
+            7,
+            8,
+            15
+          ],
+          "first": [
+            2,
+            6,
+            9,
+            15
+          ],
+          "second": [
+            3,
+            7,
+            8,
+            15
+          ],
+          "final": [
+            1,
+            7,
+            8,
+            15,
+            3,
+            7,
+            8,
+            15
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": false,
+              "inherited_wrong": false,
+              "corrected": true,
+              "regressed": false,
+              "before_exact": false,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 3586,
+          "prompt": 912,
+          "seconds": 91.48,
+          "source": "22-blind.json"
+        },
+        {
+          "task": 23,
+          "transactions": 24,
+          "target": [
+            2,
+            8,
+            7,
+            27
+          ],
+          "truth": [
+            3,
+            8,
+            7,
+            30
+          ],
+          "first": [
+            2,
+            8,
+            7,
+            27
+          ],
+          "second": [
+            3,
+            8,
+            7,
+            30
+          ],
+          "final": [
+            2,
+            8,
+            7,
+            27,
+            3,
+            8,
+            7,
+            30
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            },
+            "second": {
+              "available": true,
+              "transferred_correct": true,
+              "inherited_wrong": false,
+              "corrected": false,
+              "regressed": false,
+              "before_exact": true,
+              "final_exact": true
+            }
+          },
+          "calls": 3,
+          "tokens": 3678,
+          "prompt": 918,
+          "seconds": 47.75,
+          "source": "23-blind.json"
+        }
+      ]
+    },
+    "free": {
+      "n": 24,
+      "missing": {
+        "first": null,
+        "second": null,
+        "final": 0
+      },
+      "metrics": {
+        "joint_exact": {
+          "n": 24,
+          "passes": 15,
+          "rate": 0.625
+        },
+        "intended_exact": {
+          "n": 24,
+          "passes": 19,
+          "rate": 0.7916666666666666
+        },
+        "actual_exact": {
+          "n": 24,
+          "passes": 20,
+          "rate": 0.8333333333333334
+        }
+      },
+      "intended_to_actual_substitutions": {
+        "discrepant": 17,
+        "scorable": 17,
+        "actual_answer_is_intended": 1,
+        "intended_answer_is_actual": 4
+      },
+      "transfer_and_correction": {
+        "first": {
+          "transferred_correct": 0,
+          "inherited_wrong": 0,
+          "corrected": 0,
+          "regressed": 0,
+          "n": 0
+        },
+        "second": {
+          "transferred_correct": 0,
+          "inherited_wrong": 0,
+          "corrected": 0,
+          "regressed": 0,
+          "n": 0
+        }
+      },
+      "cost": {
+        "calls": {
+          "sum": 72,
+          "average": 3.0
+        },
+        "tokens": {
+          "sum": 86576,
+          "average": 3607.3333333333335
+        },
+        "prompt": {
+          "sum": 34221,
+          "average": 1425.875
+        },
+        "seconds": {
+          "sum": 1915.1100000000001,
+          "average": 79.79625
+        }
+      },
+      "length_strata": {
+        "12_transactions": {
+          "n": 8,
+          "joint_passes": 7,
+          "intended_passes": 7,
+          "actual_passes": 8
+        },
+        "18_transactions": {
+          "n": 8,
+          "joint_passes": 5,
+          "intended_passes": 6,
+          "actual_passes": 7
+        },
+        "24_transactions": {
+          "n": 8,
+          "joint_passes": 3,
+          "intended_passes": 6,
+          "actual_passes": 5
+        }
+      },
+      "rows": [
+        {
+          "task": 0,
+          "transactions": 12,
+          "target": [
+            3,
+            4,
+            3,
+            16
+          ],
+          "truth": [
+            3,
+            4,
+            3,
+            16
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            3,
+            4,
+            3,
+            16,
+            3,
+            4,
+            3,
+            16
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 1955,
+          "prompt": 1236,
+          "seconds": 69.87,
+          "source": "00-free.json"
+        },
+        {
+          "task": 1,
+          "transactions": 12,
+          "target": [
+            2,
+            4,
+            3,
+            15
+          ],
+          "truth": [
+            8,
+            3,
+            4,
+            11
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            2,
+            4,
+            3,
+            15,
+            8,
+            3,
+            4,
+            11
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 3807,
+          "prompt": 1221,
+          "seconds": 54.93,
+          "source": "01-free.json"
+        },
+        {
+          "task": 2,
+          "transactions": 12,
+          "target": [
+            0,
+            5,
+            2,
+            26
+          ],
+          "truth": [
+            5,
+            5,
+            2,
+            28
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            5,
+            5,
+            2,
+            28,
+            5,
+            5,
+            2,
+            28
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 4324,
+          "prompt": 1233,
+          "seconds": 84.6,
+          "source": "02-free.json"
+        },
+        {
+          "task": 3,
+          "transactions": 12,
+          "target": [
+            0,
+            4,
+            4,
+            15
+          ],
+          "truth": [
+            9,
+            3,
+            5,
+            11
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            0,
+            4,
+            4,
+            15,
+            9,
+            3,
+            5,
+            11
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 4417,
+          "prompt": 2296,
+          "seconds": 82.61,
+          "source": "03-free.json"
+        },
+        {
+          "task": 4,
+          "transactions": 12,
+          "target": [
+            10,
+            3,
+            6,
+            18
+          ],
+          "truth": [
+            10,
+            3,
+            6,
+            18
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            10,
+            3,
+            6,
+            18,
+            10,
+            3,
+            6,
+            18
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 2385,
+          "prompt": 1443,
+          "seconds": 37.45,
+          "source": "04-free.json"
+        },
+        {
+          "task": 5,
+          "transactions": 12,
+          "target": [
+            6,
+            5,
+            2,
+            20
+          ],
+          "truth": [
+            7,
+            4,
+            3,
+            13
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            6,
+            5,
+            2,
+            20,
+            7,
+            4,
+            3,
+            13
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 3040,
+          "prompt": 1236,
+          "seconds": 58.94,
+          "source": "05-free.json"
+        },
+        {
+          "task": 6,
+          "transactions": 12,
+          "target": [
+            9,
+            2,
+            6,
+            15
+          ],
+          "truth": [
+            8,
+            3,
+            5,
+            15
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            9,
+            2,
+            6,
+            15,
+            8,
+            3,
+            5,
+            15
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 3246,
+          "prompt": 1227,
+          "seconds": 71.07,
+          "source": "06-free.json"
+        },
+        {
+          "task": 7,
+          "transactions": 12,
+          "target": [
+            5,
+            4,
+            4,
+            20
+          ],
+          "truth": [
+            7,
+            3,
+            5,
+            11
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            5,
+            4,
+            4,
+            20,
+            7,
+            3,
+            5,
+            11
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 2924,
+          "prompt": 1230,
+          "seconds": 52.27,
+          "source": "07-free.json"
+        },
+        {
+          "task": 8,
+          "transactions": 18,
+          "target": [
+            16,
+            6,
+            4,
+            26
+          ],
+          "truth": [
+            16,
+            6,
+            4,
+            26
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            16,
+            6,
+            4,
+            26,
+            16,
+            6,
+            4,
+            26
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 2886,
+          "prompt": 1846,
+          "seconds": 70.16,
+          "source": "08-free.json"
+        },
+        {
+          "task": 9,
+          "transactions": 18,
+          "target": [
+            10,
+            7,
+            4,
+            15
+          ],
+          "truth": [
+            7,
+            7,
+            4,
+            12
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            10,
+            7,
+            4,
+            15,
+            7,
+            7,
+            4,
+            12
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 2845,
+          "prompt": 1290,
+          "seconds": 76.8,
+          "source": "09-free.json"
+        },
+        {
+          "task": 10,
+          "transactions": 18,
+          "target": [
+            10,
+            5,
+            7,
+            20
+          ],
+          "truth": [
+            15,
+            5,
+            7,
+            24
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            15,
+            5,
+            7,
+            24,
+            15,
+            5,
+            7,
+            24
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 3170,
+          "prompt": 1872,
+          "seconds": 110.81,
+          "source": "10-free.json"
+        },
+        {
+          "task": 11,
+          "transactions": 18,
+          "target": [
+            1,
+            6,
+            8,
+            15
+          ],
+          "truth": [
+            3,
+            7,
+            7,
+            10
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            4,
+            7,
+            7,
+            15,
+            3,
+            7,
+            7,
+            10
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 4668,
+          "prompt": 1266,
+          "seconds": 118.74,
+          "source": "11-free.json"
+        },
+        {
+          "task": 12,
+          "transactions": 18,
+          "target": [
+            6,
+            6,
+            3,
+            22
+          ],
+          "truth": [
+            6,
+            6,
+            3,
+            22
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            6,
+            6,
+            3,
+            22,
+            6,
+            6,
+            3,
+            22
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 2629,
+          "prompt": 1293,
+          "seconds": 62.69,
+          "source": "12-free.json"
+        },
+        {
+          "task": 13,
+          "transactions": 18,
+          "target": [
+            0,
+            9,
+            2,
+            20
+          ],
+          "truth": [
+            0,
+            9,
+            2,
+            20
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            0,
+            9,
+            2,
+            20,
+            0,
+            9,
+            2,
+            20
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 4210,
+          "prompt": 1290,
+          "seconds": 85.81,
+          "source": "13-free.json"
+        },
+        {
+          "task": 14,
+          "transactions": 18,
+          "target": [
+            8,
+            5,
+            7,
+            15
+          ],
+          "truth": [
+            2,
+            6,
+            6,
+            17
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            8,
+            5,
+            7,
+            15,
+            5,
+            5,
+            7,
+            17
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": false
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 4274,
+          "prompt": 1429,
+          "seconds": 76.53,
+          "source": "14-free.json"
+        },
+        {
+          "task": 15,
+          "transactions": 18,
+          "target": [
+            26,
+            4,
+            3,
+            26
+          ],
+          "truth": [
+            29,
+            4,
+            3,
+            29
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            26,
+            4,
+            3,
+            26,
+            29,
+            4,
+            3,
+            29
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 3667,
+          "prompt": 1305,
+          "seconds": 68.6,
+          "source": "15-free.json"
+        },
+        {
+          "task": 16,
+          "transactions": 24,
+          "target": [
+            2,
+            8,
+            7,
+            26
+          ],
+          "truth": [
+            2,
+            8,
+            7,
+            26
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            2,
+            8,
+            7,
+            26,
+            2,
+            8,
+            7,
+            26
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 3545,
+          "prompt": 1368,
+          "seconds": 56.82,
+          "source": "16-free.json"
+        },
+        {
+          "task": 17,
+          "transactions": 24,
+          "target": [
+            12,
+            8,
+            3,
+            19
+          ],
+          "truth": [
+            11,
+            8,
+            3,
+            18
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            12,
+            8,
+            3,
+            19,
+            12,
+            9,
+            2,
+            19
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": false
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 4646,
+          "prompt": 1353,
+          "seconds": 91.93,
+          "source": "17-free.json"
+        },
+        {
+          "task": 18,
+          "transactions": 24,
+          "target": [
+            11,
+            4,
+            14,
+            15
+          ],
+          "truth": [
+            12,
+            5,
+            13,
+            15
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            12,
+            5,
+            13,
+            15,
+            12,
+            5,
+            13,
+            15
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 3272,
+          "prompt": 1362,
+          "seconds": 80.18,
+          "source": "18-free.json"
+        },
+        {
+          "task": 19,
+          "transactions": 24,
+          "target": [
+            27,
+            8,
+            5,
+            27
+          ],
+          "truth": [
+            28,
+            8,
+            5,
+            28
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            27,
+            8,
+            5,
+            27,
+            28,
+            8,
+            5,
+            28
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 4674,
+          "prompt": 1322,
+          "seconds": 114.62,
+          "source": "19-free.json"
+        },
+        {
+          "task": 20,
+          "transactions": 24,
+          "target": [
+            26,
+            10,
+            2,
+            48
+          ],
+          "truth": [
+            26,
+            10,
+            2,
+            48
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            26,
+            10,
+            2,
+            48,
+            26,
+            10,
+            2,
+            48
+          ],
+          "missing": [],
+          "joint_exact": true,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 3509,
+          "prompt": 1872,
+          "seconds": 87.68,
+          "source": "20-free.json"
+        },
+        {
+          "task": 21,
+          "transactions": 24,
+          "target": [
+            7,
+            8,
+            4,
+            24
+          ],
+          "truth": [
+            6,
+            8,
+            4,
+            23
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            7,
+            8,
+            4,
+            24,
+            7,
+            8,
+            4,
+            24
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": false
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 4605,
+          "prompt": 1347,
+          "seconds": 86.84,
+          "source": "21-free.json"
+        },
+        {
+          "task": 22,
+          "transactions": 24,
+          "target": [
+            1,
+            7,
+            8,
+            15
+          ],
+          "truth": [
+            3,
+            7,
+            8,
+            15
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            3,
+            7,
+            8,
+            15,
+            3,
+            7,
+            8,
+            15
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": false,
+            "actual_exact": true
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 3188,
+          "prompt": 1540,
+          "seconds": 106.4,
+          "source": "22-free.json"
+        },
+        {
+          "task": 23,
+          "transactions": 24,
+          "target": [
+            2,
+            8,
+            7,
+            27
+          ],
+          "truth": [
+            3,
+            8,
+            7,
+            30
+          ],
+          "first": null,
+          "second": null,
+          "final": [
+            2,
+            8,
+            7,
+            27,
+            1,
+            9,
+            10,
+            27
+          ],
+          "missing": [],
+          "joint_exact": false,
+          "split": {
+            "intended_exact": true,
+            "actual_exact": false
+          },
+          "transfer": {
+            "first": {
+              "available": false
+            },
+            "second": {
+              "available": false
+            }
+          },
+          "calls": 3,
+          "tokens": 4690,
+          "prompt": 1344,
+          "seconds": 108.76,
+          "source": "23-free.json"
+        }
+      ]
+    }
+  },
+  "paired": {
+    "shared_vs_blind": {
+      "arms": [
+        "shared",
+        "blind"
+      ],
+      "n_paired": 24,
+      "measures": {
+        "joint_exact": {
+          "mcnemar": {
+            "n": 24,
+            "discordant_a_fail_b_pass": 5,
+            "discordant_a_pass_b_fail": 5,
+            "two_sided_exact_p": 1.0
+          },
+          "paired_bootstrap": {
+            "n": 24,
+            "mean_difference": 0.0,
+            "ci95": [
+              -0.25,
+              0.25
+            ]
+          }
+        },
+        "intended_exact": {
+          "mcnemar": {
+            "n": 24,
+            "discordant_a_fail_b_pass": 6,
+            "discordant_a_pass_b_fail": 7,
+            "two_sided_exact_p": 1.0
+          },
+          "paired_bootstrap": {
+            "n": 24,
+            "mean_difference": -0.041666666666666664,
+            "ci95": [
+              -0.3333333333333333,
+              0.25
+            ]
+          }
+        },
+        "actual_exact": {
+          "mcnemar": {
+            "n": 24,
+            "discordant_a_fail_b_pass": 0,
+            "discordant_a_pass_b_fail": 5,
+            "two_sided_exact_p": 0.0625
+          },
+          "paired_bootstrap": {
+            "n": 24,
+            "mean_difference": -0.20833333333333334,
+            "ci95": [
+              -0.375,
+              -0.041666666666666664
+            ]
+          }
+        }
+      },
+      "discordant_tasks": {
+        "joint_exact": [
+          2,
+          7,
+          9,
+          10,
+          12,
+          15,
+          17,
+          18,
+          22,
+          23
+        ],
+        "intended_exact": [
+          1,
+          2,
+          3,
+          7,
+          9,
+          10,
+          12,
+          14,
+          15,
+          17,
+          18,
+          22,
+          23
+        ],
+        "actual_exact": [
+          9,
+          11,
+          12,
+          14,
+          17
+        ]
+      }
+    },
+    "shared_vs_free": {
+      "arms": [
+        "shared",
+        "free"
+      ],
+      "n_paired": 24,
+      "measures": {
+        "joint_exact": {
+          "mcnemar": {
+            "n": 24,
+            "discordant_a_fail_b_pass": 4,
+            "discordant_a_pass_b_fail": 2,
+            "two_sided_exact_p": 0.6875
+          },
+          "paired_bootstrap": {
+            "n": 24,
+            "mean_difference": 0.08333333333333333,
+            "ci95": [
+              -0.125,
+              0.2916666666666667
+            ]
+          }
+        },
+        "intended_exact": {
+          "mcnemar": {
+            "n": 24,
+            "discordant_a_fail_b_pass": 4,
+            "discordant_a_pass_b_fail": 0,
+            "two_sided_exact_p": 0.125
+          },
+          "paired_bootstrap": {
+            "n": 24,
+            "mean_difference": 0.16666666666666666,
+            "ci95": [
+              0.041666666666666664,
+              0.3333333333333333
+            ]
+          }
+        },
+        "actual_exact": {
+          "mcnemar": {
+            "n": 24,
+            "discordant_a_fail_b_pass": 3,
+            "discordant_a_pass_b_fail": 4,
+            "two_sided_exact_p": 1.0
+          },
+          "paired_bootstrap": {
+            "n": 24,
+            "mean_difference": -0.041666666666666664,
+            "ci95": [
+              -0.25,
+              0.16666666666666666
+            ]
+          }
+        }
+      },
+      "discordant_tasks": {
+        "joint_exact": [
+          1,
+          3,
+          6,
+          17,
+          19,
+          21
+        ],
+        "intended_exact": [
+          6,
+          14,
+          19,
+          23
+        ],
+        "actual_exact": [
+          1,
+          3,
+          14,
+          17,
+          19,
+          21,
+          23
+        ]
+      }
+    },
+    "blind_vs_free": {
+      "arms": [
+        "blind",
+        "free"
+      ],
+      "n_paired": 24,
+      "measures": {
+        "joint_exact": {
+          "mcnemar": {
+            "n": 24,
+            "discordant_a_fail_b_pass": 8,
+            "discordant_a_pass_b_fail": 6,
+            "two_sided_exact_p": 0.79052734375
+          },
+          "paired_bootstrap": {
+            "n": 24,
+            "mean_difference": 0.08333333333333333,
+            "ci95": [
+              -0.20833333333333334,
+              0.375
+            ]
+          }
+        },
+        "intended_exact": {
+          "mcnemar": {
+            "n": 24,
+            "discordant_a_fail_b_pass": 9,
+            "discordant_a_pass_b_fail": 4,
+            "two_sided_exact_p": 0.266845703125
+          },
+          "paired_bootstrap": {
+            "n": 24,
+            "mean_difference": 0.20833333333333334,
+            "ci95": [
+              -0.08333333333333333,
+              0.5
+            ]
+          }
+        },
+        "actual_exact": {
+          "mcnemar": {
+            "n": 24,
+            "discordant_a_fail_b_pass": 6,
+            "discordant_a_pass_b_fail": 2,
+            "two_sided_exact_p": 0.2890625
+          },
+          "paired_bootstrap": {
+            "n": 24,
+            "mean_difference": 0.16666666666666666,
+            "ci95": [
+              -0.041666666666666664,
+              0.375
+            ]
+          }
+        }
+      },
+      "discordant_tasks": {
+        "joint_exact": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          9,
+          10,
+          12,
+          15,
+          18,
+          19,
+          21,
+          22,
+          23
+        ],
+        "intended_exact": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          9,
+          10,
+          12,
+          15,
+          17,
+          18,
+          19,
+          22
+        ],
+        "actual_exact": [
+          1,
+          3,
+          9,
+          11,
+          12,
+          19,
+          21,
+          23
+        ]
+      }
+    }
+  }
+}

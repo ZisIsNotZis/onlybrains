@@ -1,0 +1,383 @@
+{
+  "source": "runs/pic/confirm_full_primary_high.jsonl",
+  "method": "saved-record audit only; no benchmark loading, harness call, or candidate execution",
+  "n_rows": 94,
+  "n_task_pairs": 47,
+  "endpoint_rule": "parse_ok AND schema_ok AND eval_valid AND passed",
+  "evaluator_exception_rows": 9,
+  "evaluator_exceptions": [
+    {
+      "task_id": "cognitive/state_trace2/s604_n6_a3_l120",
+      "condition": "plain",
+      "detail": "eval exception AttributeError: 'NoneType' object has no attribute 'get'"
+    },
+    {
+      "task_id": "evalplus/MBPP/106",
+      "condition": "structured",
+      "detail": "eval exception AttributeError: 'NoneType' object has no attribute 'setup'"
+    },
+    {
+      "task_id": "evalplus/MBPP/106",
+      "condition": "plain",
+      "detail": "eval exception AttributeError: 'NoneType' object has no attribute 'setup'"
+    },
+    {
+      "task_id": "evalplus/MBPP/445",
+      "condition": "plain",
+      "detail": "eval exception AttributeError: 'NoneType' object has no attribute 'setup'"
+    },
+    {
+      "task_id": "evalplus/MBPP/786",
+      "condition": "plain",
+      "detail": "eval exception AttributeError: 'NoneType' object has no attribute 'setup'"
+    },
+    {
+      "task_id": "evalplus/MBPP/445",
+      "condition": "structured",
+      "detail": "eval exception AttributeError: 'NoneType' object has no attribute 'setup'"
+    },
+    {
+      "task_id": "evalplus/MBPP/267",
+      "condition": "plain",
+      "detail": "eval exception AttributeError: 'NoneType' object has no attribute 'setup'"
+    },
+    {
+      "task_id": "evalplus/MBPP/786",
+      "condition": "structured",
+      "detail": "eval exception AttributeError: 'NoneType' object has no attribute 'setup'"
+    },
+    {
+      "task_id": "evalplus/MBPP/267",
+      "condition": "structured",
+      "detail": "eval exception AttributeError: 'NoneType' object has no attribute 'setup'"
+    }
+  ],
+  "other_known_response_failures": [
+    {
+      "task_id": "bird/formula_1/q896",
+      "condition": "structured",
+      "parse_ok": false,
+      "detail": "no JSON object"
+    }
+  ],
+  "complete_pair_result": {
+    "n_pairs": 42,
+    "plain_pass": 33,
+    "structured_pass": 21,
+    "plain_rate": 0.7857142857142857,
+    "structured_rate": 0.5,
+    "structured_minus_plain": -0.2857142857142857,
+    "plain_only": 13,
+    "structured_only": 1,
+    "paired_task_results": [
+      {
+        "task_id": "bird/card_games/q530",
+        "plain": false,
+        "structured": false
+      },
+      {
+        "task_id": "bird/codebase_community/q672",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "bird/debit_card_specializing/q1480",
+        "plain": true,
+        "structured": false
+      },
+      {
+        "task_id": "bird/debit_card_specializing/q1526",
+        "plain": false,
+        "structured": true
+      },
+      {
+        "task_id": "bird/formula_1/q896",
+        "plain": false,
+        "structured": false
+      },
+      {
+        "task_id": "bird/formula_1/q940",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "bird/student_club/q1427",
+        "plain": false,
+        "structured": false
+      },
+      {
+        "task_id": "bird/thrombosis_prediction/q1294",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "cognitive/arith_chain2/s401_n30",
+        "plain": true,
+        "structured": false
+      },
+      {
+        "task_id": "cognitive/arith_chain2/s402_n30",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "cognitive/arith_chain2/s403_n30",
+        "plain": true,
+        "structured": false
+      },
+      {
+        "task_id": "cognitive/arith_chain2/s404_n30",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "cognitive/csp_coloring2/s701_n10_c3_d0.4",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "cognitive/csp_coloring2/s702_n10_c3_d0.4",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "cognitive/csp_coloring2/s703_n10_c3_d0.4",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "cognitive/csp_coloring2/s704_n10_c3_d0.4",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "cognitive/csp_coloring2/s705_n10_c3_d0.4",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "cognitive/csp_coloring2/s706_n10_c3_d0.4",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "cognitive/csp_coloring2/s707_n12_c3_d0.4",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "cognitive/csp_coloring2/s708_n12_c3_d0.4",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "cognitive/state_cp/s611_n6_a3_l120_k20",
+        "plain": false,
+        "structured": false
+      },
+      {
+        "task_id": "cognitive/state_trace2/s601_n6_a3_l120",
+        "plain": false,
+        "structured": false
+      },
+      {
+        "task_id": "cognitive/state_trace2/s602_n6_a3_l120",
+        "plain": true,
+        "structured": false
+      },
+      {
+        "task_id": "cognitive/state_trace2/s603_n6_a3_l120",
+        "plain": false,
+        "structured": false
+      },
+      {
+        "task_id": "cognitive/state_trace2/s607_n6_a3_l180",
+        "plain": false,
+        "structured": false
+      },
+      {
+        "task_id": "cognitive/state_trace2/s608_n6_a3_l180",
+        "plain": false,
+        "structured": false
+      },
+      {
+        "task_id": "cognitive/verify_chain/s521_n40_k10_m9973",
+        "plain": true,
+        "structured": false
+      },
+      {
+        "task_id": "cognitive/verify_chain/s522_n40_k10_m9973",
+        "plain": true,
+        "structured": false
+      },
+      {
+        "task_id": "cognitive/verify_chain/s523_n40_k10_m9973",
+        "plain": true,
+        "structured": false
+      },
+      {
+        "task_id": "cognitive/verify_chain/s524_n40_k10_m9973",
+        "plain": true,
+        "structured": false
+      },
+      {
+        "task_id": "custom/docs-synthesis",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "custom/html-table-extract",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "custom/invoice-summary",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "custom/log-report",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "evalplus/HumanEval/110",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "evalplus/HumanEval/117",
+        "plain": true,
+        "structured": false
+      },
+      {
+        "task_id": "evalplus/HumanEval/123",
+        "plain": true,
+        "structured": false
+      },
+      {
+        "task_id": "evalplus/HumanEval/57",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "evalplus/HumanEval/60",
+        "plain": true,
+        "structured": false
+      },
+      {
+        "task_id": "evalplus/HumanEval/81",
+        "plain": true,
+        "structured": true
+      },
+      {
+        "task_id": "evalplus/HumanEval/82",
+        "plain": true,
+        "structured": false
+      },
+      {
+        "task_id": "evalplus/HumanEval/93",
+        "plain": true,
+        "structured": false
+      }
+    ]
+  },
+  "incomplete_pairs": [
+    {
+      "task_id": "cognitive/state_trace2/s604_n6_a3_l120",
+      "plain_exception": "eval exception AttributeError: 'NoneType' object has no attribute 'get'",
+      "structured_exception": null
+    },
+    {
+      "task_id": "evalplus/MBPP/106",
+      "plain_exception": "eval exception AttributeError: 'NoneType' object has no attribute 'setup'",
+      "structured_exception": "eval exception AttributeError: 'NoneType' object has no attribute 'setup'"
+    },
+    {
+      "task_id": "evalplus/MBPP/267",
+      "plain_exception": "eval exception AttributeError: 'NoneType' object has no attribute 'setup'",
+      "structured_exception": "eval exception AttributeError: 'NoneType' object has no attribute 'setup'"
+    },
+    {
+      "task_id": "evalplus/MBPP/445",
+      "plain_exception": "eval exception AttributeError: 'NoneType' object has no attribute 'setup'",
+      "structured_exception": "eval exception AttributeError: 'NoneType' object has no attribute 'setup'"
+    },
+    {
+      "task_id": "evalplus/MBPP/786",
+      "plain_exception": "eval exception AttributeError: 'NoneType' object has no attribute 'setup'",
+      "structured_exception": "eval exception AttributeError: 'NoneType' object has no attribute 'setup'"
+    }
+  ],
+  "missingness_bounds_all_47_if_same_task_set": {
+    "missing_pairs": 5,
+    "plain_pass_range": [
+      33,
+      38
+    ],
+    "structured_pass_range": [
+      21,
+      25
+    ],
+    "structured_minus_plain_success_count_range": [
+      -17,
+      -8
+    ],
+    "structured_minus_plain_rate_range": [
+      -0.3617021276595745,
+      -0.1702127659574468
+    ],
+    "assumption": "For each exception-affected arm, the outcome may be either 0 or 1. Any paired arm with a recorded protocol/schema failure remains fixed at 0. No imputation or missing-at-random assumption."
+  },
+  "by_category_complete_pairs": {
+    "code_implementation": {
+      "n_complete_pairs": 0,
+      "plain_pass": 0,
+      "structured_pass": 0,
+      "plain_only": 0,
+      "structured_only": 0
+    },
+    "code_repair": {
+      "n_complete_pairs": 8,
+      "plain_pass": 8,
+      "structured_pass": 3,
+      "plain_only": 5,
+      "structured_only": 0
+    },
+    "constraint_information": {
+      "n_complete_pairs": 8,
+      "plain_pass": 8,
+      "structured_pass": 8,
+      "plain_only": 0,
+      "structured_only": 0
+    },
+    "multi_file_engineering": {
+      "n_complete_pairs": 4,
+      "plain_pass": 4,
+      "structured_pass": 4,
+      "plain_only": 0,
+      "structured_only": 0
+    },
+    "serial_arithmetic": {
+      "n_complete_pairs": 8,
+      "plain_pass": 8,
+      "structured_pass": 2,
+      "plain_only": 6,
+      "structured_only": 0
+    },
+    "sql_database": {
+      "n_complete_pairs": 8,
+      "plain_pass": 4,
+      "structured_pass": 4,
+      "plain_only": 1,
+      "structured_only": 1
+    },
+    "state_tracking": {
+      "n_complete_pairs": 6,
+      "plain_pass": 1,
+      "structured_pass": 0,
+      "plain_only": 1,
+      "structured_only": 0
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "observed_exit": 143,
+  "complete": 250,
+  "partial": {
+    "068-shared": 2,
+    "014-shared": 1,
+    "028-free": 2,
+    "091-free": 2,
+    "004-free": 2,
+    "054-blind": 1,
+    "032-shared": 2,
+    "025-free": 1
+  },
+  "when": "2026-12-30T15:16:27+08:00",
+  "notes": "No known OOM event, no active writer. Resume from recorded responses. Up to 12 unrecorded in-flight requests may have consumed compute.",
+  "possible_interrupted": [
+    "091-free",
+    "068-shared",
+    "004-free",
+    "032-shared",
+    "028-free",
+    "025-free",
+    "014-shared",
+    "054-blind",
+    "038-free",
+    "064-blind",
+    "081-shared",
+    "006-blind"
+  ],
+  "method": "First 262 scheduled cells (250 complete + 12 active) whose output mtime followed the original resume note. Derived once on original storage."
+}

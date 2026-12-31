@@ -1,0 +1,3 @@
+kind,n,free_exact,isolated_exact,free_rate,isolated_rate,isolated_minus_free,ci95_low,ci95_high,free_tokens,isolated_tokens,free_seconds,isolated_seconds
+independent,16,16,16,1.0,1.0,0.0,0.0,0.0,1022.25,827.25,212.9105,185.59525
+interdependent,16,16,15,1.0,0.9375,-0.0625,-0.1875,0.0,1063.8125,1029.625,224.9851875,207.5845625

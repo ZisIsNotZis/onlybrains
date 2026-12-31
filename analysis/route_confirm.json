@@ -1,0 +1,81 @@
+{
+  "n_cells": 144,
+  "results": {
+    "integrated": {
+      "n": 48,
+      "free": 7,
+      "arm_pass": 8,
+      "difference": 0.020833333333333332,
+      "ci95": [
+        -0.125,
+        0.16666666666666666
+      ],
+      "discordant_arm_gain": 7,
+      "discordant_free_gain": 6,
+      "exact_p": 1.0,
+      "nontruncated_n": 48,
+      "nontruncated_free": 7,
+      "nontruncated_arm": 8
+    },
+    "packaged": {
+      "n": 48,
+      "free": 7,
+      "arm_pass": 30,
+      "difference": 0.4791666666666667,
+      "ci95": [
+        0.3125,
+        0.6458333333333334
+      ],
+      "discordant_arm_gain": 25,
+      "discordant_free_gain": 2,
+      "exact_p": 5.647540092468262e-06,
+      "nontruncated_n": 48,
+      "nontruncated_free": 7,
+      "nontruncated_arm": 30
+    },
+    "holm_adjusted_p": {
+      "packaged": 1.1295080184936523e-05,
+      "integrated": 1.0
+    },
+    "truncation": {
+      "free": {
+        "free": 0,
+        "worker0": 0,
+        "worker1": 0,
+        "integrator": 0
+      },
+      "integrated": {
+        "free": 0,
+        "worker0": 0,
+        "worker1": 0,
+        "integrator": 0
+      },
+      "packaged": {
+        "free": 0,
+        "worker0": 0,
+        "worker1": 0,
+        "integrator": 0
+      }
+    },
+    "cost": {
+      "free": {
+        "calls": 144,
+        "mean_calls": 3.0,
+        "completion_tokens": 74001,
+        "mean_tokens": 1541.6875
+      },
+      "integrated": {
+        "calls": 144,
+        "mean_calls": 3.0,
+        "completion_tokens": 54666,
+        "mean_tokens": 1138.875
+      },
+      "packaged": {
+        "calls": 96,
+        "mean_calls": 2.0,
+        "completion_tokens": 32628,
+        "mean_tokens": 679.75
+      }
+    }
+  }
+}

@@ -1,0 +1,1265 @@
+{
+  "input": "runs/p2/trace_dev",
+  "n_records": 36,
+  "arms": {
+    "shared": {
+      "n_rows": 12,
+      "missing_by_field": {
+        "first": 0,
+        "second": 1,
+        "final": 0
+      },
+      "metrics": {
+        "first": {
+          "n": 12,
+          "missing": 0,
+          "exact_passes": 8,
+          "exact_rate": 0.6666666666666666,
+          "element_accuracy": 0.7291666666666666
+        },
+        "second": {
+          "n": 12,
+          "missing": 1,
+          "exact_passes": 11,
+          "exact_rate": 0.9166666666666666,
+          "element_accuracy": 0.9166666666666666
+        },
+        "final": {
+          "n": 12,
+          "missing": 0,
+          "exact_passes": 12,
+          "exact_rate": 1.0,
+          "element_accuracy": 1.0
+        }
+      },
+      "recovered_vs_second": 1,
+      "lost_vs_second": 0,
+      "cost": {
+        "tokens": {
+          "n": 12,
+          "total": 20468,
+          "mean": 1705.6666666666667
+        },
+        "prompt": {
+          "n": 12,
+          "total": 13573,
+          "mean": 1131.0833333333333
+        },
+        "seconds": {
+          "n": 12,
+          "total": 445.44,
+          "mean": 37.12
+        },
+        "calls": {
+          "n": 12,
+          "total": 36,
+          "mean": 3.0
+        }
+      },
+      "rows": [
+        {
+          "task": 0,
+          "source": "runs/p2/trace_dev/00-shared.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "second": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1002,
+          "prompt": 1053,
+          "seconds": 15.18,
+          "calls": 3
+        },
+        {
+          "task": 1,
+          "source": "runs/p2/trace_dev/01-shared.json",
+          "missing": [
+            "second"
+          ],
+          "first": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "second": {
+            "missing": true,
+            "exact": false,
+            "element_accuracy": 0.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": true,
+          "lost_vs_second": false,
+          "tokens": 1563,
+          "prompt": 1234,
+          "seconds": 68.77,
+          "calls": 3
+        },
+        {
+          "task": 10,
+          "source": "runs/p2/trace_dev/10-shared.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": false,
+            "element_accuracy": 0.5
+          },
+          "second": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 2391,
+          "prompt": 1170,
+          "seconds": 31.79,
+          "calls": 3
+        },
+        {
+          "task": 11,
+          "source": "runs/p2/trace_dev/11-shared.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": false,
+            "element_accuracy": 0.0
+          },
+          "second": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1799,
+          "prompt": 1175,
+          "seconds": 60.11,
+          "calls": 3
+        },
+        {
+          "task": 2,
+          "source": "runs/p2/trace_dev/02-shared.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "second": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1755,
+          "prompt": 1056,
+          "seconds": 20.49,
+          "calls": 3
+        },
+        {
+          "task": 3,
+          "source": "runs/p2/trace_dev/03-shared.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": false,
+            "element_accuracy": 0.0
+          },
+          "second": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1047,
+          "prompt": 1062,
+          "seconds": 20.95,
+          "calls": 3
+        },
+        {
+          "task": 4,
+          "source": "runs/p2/trace_dev/04-shared.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "second": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 2045,
+          "prompt": 1125,
+          "seconds": 41.52,
+          "calls": 3
+        },
+        {
+          "task": 5,
+          "source": "runs/p2/trace_dev/05-shared.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "second": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1990,
+          "prompt": 1113,
+          "seconds": 30.42,
+          "calls": 3
+        },
+        {
+          "task": 6,
+          "source": "runs/p2/trace_dev/06-shared.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "second": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1577,
+          "prompt": 1114,
+          "seconds": 54.06,
+          "calls": 3
+        },
+        {
+          "task": 7,
+          "source": "runs/p2/trace_dev/07-shared.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": false,
+            "element_accuracy": 0.25
+          },
+          "second": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1880,
+          "prompt": 1113,
+          "seconds": 21.59,
+          "calls": 3
+        },
+        {
+          "task": 8,
+          "source": "runs/p2/trace_dev/08-shared.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "second": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1951,
+          "prompt": 1179,
+          "seconds": 57.91,
+          "calls": 3
+        },
+        {
+          "task": 9,
+          "source": "runs/p2/trace_dev/09-shared.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "second": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1468,
+          "prompt": 1179,
+          "seconds": 22.65,
+          "calls": 3
+        }
+      ],
+      "discrepant": 8,
+      "intended_intrusions": 0
+    },
+    "blind": {
+      "n_rows": 12,
+      "missing_by_field": {
+        "first": 0,
+        "second": 2,
+        "final": 0
+      },
+      "metrics": {
+        "first": {
+          "n": 12,
+          "missing": 0,
+          "exact_passes": 10,
+          "exact_rate": 0.8333333333333334,
+          "element_accuracy": 0.9583333333333334
+        },
+        "second": {
+          "n": 12,
+          "missing": 2,
+          "exact_passes": 7,
+          "exact_rate": 0.5833333333333334,
+          "element_accuracy": 0.6458333333333334
+        },
+        "final": {
+          "n": 12,
+          "missing": 0,
+          "exact_passes": 11,
+          "exact_rate": 0.9166666666666666,
+          "element_accuracy": 0.9166666666666666
+        }
+      },
+      "recovered_vs_second": 4,
+      "lost_vs_second": 0,
+      "cost": {
+        "tokens": {
+          "n": 12,
+          "total": 17587,
+          "mean": 1465.5833333333333
+        },
+        "prompt": {
+          "n": 12,
+          "total": 10122,
+          "mean": 843.5
+        },
+        "seconds": {
+          "n": 12,
+          "total": 428.55,
+          "mean": 35.7125
+        },
+        "calls": {
+          "n": 12,
+          "total": 36,
+          "mean": 3.0
+        }
+      },
+      "rows": [
+        {
+          "task": 0,
+          "source": "runs/p2/trace_dev/00-blind.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "second": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 828,
+          "prompt": 740,
+          "seconds": 17.35,
+          "calls": 3
+        },
+        {
+          "task": 1,
+          "source": "runs/p2/trace_dev/01-blind.json",
+          "missing": [
+            "second"
+          ],
+          "first": {
+            "missing": false,
+            "exact": false,
+            "element_accuracy": 0.75
+          },
+          "second": {
+            "missing": true,
+            "exact": false,
+            "element_accuracy": 0.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": true,
+          "lost_vs_second": false,
+          "tokens": 1109,
+          "prompt": 962,
+          "seconds": 25.97,
+          "calls": 3
+        },
+        {
+          "task": 10,
+          "source": "runs/p2/trace_dev/10-blind.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "second": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1678,
+          "prompt": 849,
+          "seconds": 79.45,
+          "calls": 3
+        },
+        {
+          "task": 11,
+          "source": "runs/p2/trace_dev/11-blind.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "second": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 2025,
+          "prompt": 854,
+          "seconds": 20.07,
+          "calls": 3
+        },
+        {
+          "task": 2,
+          "source": "runs/p2/trace_dev/02-blind.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": false,
+            "element_accuracy": 0.75
+          },
+          "second": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 850,
+          "prompt": 737,
+          "seconds": 27.95,
+          "calls": 3
+        },
+        {
+          "task": 3,
+          "source": "runs/p2/trace_dev/03-blind.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "second": {
+            "missing": false,
+            "exact": false,
+            "element_accuracy": 0.75
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": true,
+          "lost_vs_second": false,
+          "tokens": 1117,
+          "prompt": 737,
+          "seconds": 58.5,
+          "calls": 3
+        },
+        {
+          "task": 4,
+          "source": "runs/p2/trace_dev/04-blind.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "second": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1387,
+          "prompt": 802,
+          "seconds": 16.55,
+          "calls": 3
+        },
+        {
+          "task": 5,
+          "source": "runs/p2/trace_dev/05-blind.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "second": {
+            "missing": false,
+            "exact": false,
+            "element_accuracy": 0.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": true,
+          "lost_vs_second": false,
+          "tokens": 1838,
+          "prompt": 796,
+          "seconds": 99.73,
+          "calls": 3
+        },
+        {
+          "task": 6,
+          "source": "runs/p2/trace_dev/06-blind.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "second": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1594,
+          "prompt": 794,
+          "seconds": 19.24,
+          "calls": 3
+        },
+        {
+          "task": 7,
+          "source": "runs/p2/trace_dev/07-blind.json",
+          "missing": [
+            "second"
+          ],
+          "first": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "second": {
+            "missing": true,
+            "exact": false,
+            "element_accuracy": 0.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": true,
+          "lost_vs_second": false,
+          "tokens": 1196,
+          "prompt": 1144,
+          "seconds": 18.4,
+          "calls": 3
+        },
+        {
+          "task": 8,
+          "source": "runs/p2/trace_dev/08-blind.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "second": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1692,
+          "prompt": 854,
+          "seconds": 21.47,
+          "calls": 3
+        },
+        {
+          "task": 9,
+          "source": "runs/p2/trace_dev/09-blind.json",
+          "missing": [],
+          "first": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "second": {
+            "missing": false,
+            "exact": false,
+            "element_accuracy": 0.0
+          },
+          "final": {
+            "missing": false,
+            "exact": false,
+            "element_accuracy": 0.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 2273,
+          "prompt": 853,
+          "seconds": 23.87,
+          "calls": 3
+        }
+      ],
+      "discrepant": 8,
+      "intended_intrusions": 0
+    },
+    "free": {
+      "n_rows": 12,
+      "missing_by_field": {
+        "first": null,
+        "second": null,
+        "final": 0
+      },
+      "metrics": {
+        "first": null,
+        "second": null,
+        "final": {
+          "n": 12,
+          "missing": 0,
+          "exact_passes": 11,
+          "exact_rate": 0.9166666666666666,
+          "element_accuracy": 0.9791666666666666
+        }
+      },
+      "recovered_vs_second": null,
+      "lost_vs_second": null,
+      "cost": {
+        "tokens": {
+          "n": 12,
+          "total": 16425,
+          "mean": 1368.75
+        },
+        "prompt": {
+          "n": 12,
+          "total": 13369,
+          "mean": 1114.0833333333333
+        },
+        "seconds": {
+          "n": 12,
+          "total": 483.21,
+          "mean": 40.2675
+        },
+        "calls": {
+          "n": 12,
+          "total": 36,
+          "mean": 3.0
+        }
+      },
+      "rows": [
+        {
+          "task": 0,
+          "source": "runs/p2/trace_dev/00-free.json",
+          "missing": [],
+          "first": null,
+          "second": null,
+          "final": {
+            "missing": false,
+            "exact": false,
+            "element_accuracy": 0.75
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1019,
+          "prompt": 1037,
+          "seconds": 16.47,
+          "calls": 3
+        },
+        {
+          "task": 1,
+          "source": "runs/p2/trace_dev/01-free.json",
+          "missing": [],
+          "first": null,
+          "second": null,
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 940,
+          "prompt": 1037,
+          "seconds": 80.1,
+          "calls": 3
+        },
+        {
+          "task": 10,
+          "source": "runs/p2/trace_dev/10-free.json",
+          "missing": [],
+          "first": null,
+          "second": null,
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1537,
+          "prompt": 1145,
+          "seconds": 78.32,
+          "calls": 3
+        },
+        {
+          "task": 11,
+          "source": "runs/p2/trace_dev/11-free.json",
+          "missing": [],
+          "first": null,
+          "second": null,
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 2055,
+          "prompt": 1148,
+          "seconds": 29.83,
+          "calls": 3
+        },
+        {
+          "task": 2,
+          "source": "runs/p2/trace_dev/02-free.json",
+          "missing": [],
+          "first": null,
+          "second": null,
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1042,
+          "prompt": 1299,
+          "seconds": 15.91,
+          "calls": 3
+        },
+        {
+          "task": 3,
+          "source": "runs/p2/trace_dev/03-free.json",
+          "missing": [],
+          "first": null,
+          "second": null,
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1021,
+          "prompt": 1037,
+          "seconds": 18.14,
+          "calls": 3
+        },
+        {
+          "task": 4,
+          "source": "runs/p2/trace_dev/04-free.json",
+          "missing": [],
+          "first": null,
+          "second": null,
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1399,
+          "prompt": 1091,
+          "seconds": 73.72,
+          "calls": 3
+        },
+        {
+          "task": 5,
+          "source": "runs/p2/trace_dev/05-free.json",
+          "missing": [],
+          "first": null,
+          "second": null,
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1056,
+          "prompt": 1088,
+          "seconds": 17.57,
+          "calls": 3
+        },
+        {
+          "task": 6,
+          "source": "runs/p2/trace_dev/06-free.json",
+          "missing": [],
+          "first": null,
+          "second": null,
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1197,
+          "prompt": 1091,
+          "seconds": 58.98,
+          "calls": 3
+        },
+        {
+          "task": 7,
+          "source": "runs/p2/trace_dev/07-free.json",
+          "missing": [],
+          "first": null,
+          "second": null,
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1401,
+          "prompt": 1088,
+          "seconds": 15.52,
+          "calls": 3
+        },
+        {
+          "task": 8,
+          "source": "runs/p2/trace_dev/08-free.json",
+          "missing": [],
+          "first": null,
+          "second": null,
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 1273,
+          "prompt": 1154,
+          "seconds": 17.93,
+          "calls": 3
+        },
+        {
+          "task": 9,
+          "source": "runs/p2/trace_dev/09-free.json",
+          "missing": [],
+          "first": null,
+          "second": null,
+          "final": {
+            "missing": false,
+            "exact": true,
+            "element_accuracy": 1.0
+          },
+          "recovered_vs_second": false,
+          "lost_vs_second": false,
+          "tokens": 2485,
+          "prompt": 1154,
+          "seconds": 60.72,
+          "calls": 3
+        }
+      ],
+      "discrepant": 8,
+      "intended_intrusions": 0
+    }
+  },
+  "paired": {
+    "blind_vs_free": {
+      "arms": [
+        "free",
+        "blind"
+      ],
+      "paired_bootstrap": {
+        "n": 12,
+        "mean_difference": 0.0,
+        "ci95": [
+          -0.25,
+          0.25
+        ]
+      },
+      "mcnemar": {
+        "n": 12,
+        "discordant_a_fail_b_pass": 1,
+        "discordant_a_pass_b_fail": 1,
+        "two_sided_exact_p": 1.0
+      },
+      "tasks": [
+        {
+          "task": 0,
+          "a_exact": false,
+          "b_exact": true
+        },
+        {
+          "task": 1,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 10,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 11,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 2,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 3,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 4,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 5,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 6,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 7,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 8,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 9,
+          "a_exact": true,
+          "b_exact": false
+        }
+      ]
+    },
+    "blind_vs_shared": {
+      "arms": [
+        "shared",
+        "blind"
+      ],
+      "paired_bootstrap": {
+        "n": 12,
+        "mean_difference": -0.08333333333333333,
+        "ci95": [
+          -0.25,
+          0.0
+        ]
+      },
+      "mcnemar": {
+        "n": 12,
+        "discordant_a_fail_b_pass": 0,
+        "discordant_a_pass_b_fail": 1,
+        "two_sided_exact_p": 1.0
+      },
+      "tasks": [
+        {
+          "task": 0,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 1,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 10,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 11,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 2,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 3,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 4,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 5,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 6,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 7,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 8,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 9,
+          "a_exact": true,
+          "b_exact": false
+        }
+      ]
+    },
+    "free_vs_shared": {
+      "arms": [
+        "shared",
+        "free"
+      ],
+      "paired_bootstrap": {
+        "n": 12,
+        "mean_difference": -0.08333333333333333,
+        "ci95": [
+          -0.25,
+          0.0
+        ]
+      },
+      "mcnemar": {
+        "n": 12,
+        "discordant_a_fail_b_pass": 0,
+        "discordant_a_pass_b_fail": 1,
+        "two_sided_exact_p": 1.0
+      },
+      "tasks": [
+        {
+          "task": 0,
+          "a_exact": true,
+          "b_exact": false
+        },
+        {
+          "task": 1,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 10,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 11,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 2,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 3,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 4,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 5,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 6,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 7,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 8,
+          "a_exact": true,
+          "b_exact": true
+        },
+        {
+          "task": 9,
+          "a_exact": true,
+          "b_exact": true
+        }
+      ]
+    }
+  }
+}

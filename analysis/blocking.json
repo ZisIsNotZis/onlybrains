@@ -1,0 +1,115 @@
+{
+  "protocol": "depth22-blocking-v1",
+  "seeds": [
+    800,
+    801,
+    802,
+    803,
+    804,
+    805,
+    806,
+    807,
+    808,
+    809,
+    810,
+    811,
+    812,
+    813,
+    814,
+    815,
+    816,
+    817,
+    818,
+    819
+  ],
+  "paired_tasks": 20,
+  "metrics": {
+    "joint": {
+      "n": 20,
+      "full_path": 0.0,
+      "blocked": 0.3,
+      "paired_difference": 0.3,
+      "ci95": [
+        0.1,
+        0.5
+      ],
+      "discordant_gain": 6,
+      "discordant_loss": 0,
+      "exact_p": 0.03125,
+      "exact_test": "McNemar"
+    },
+    "route": {
+      "n": 20,
+      "full_path": 0.1,
+      "blocked": 0.6,
+      "paired_difference": 0.5,
+      "ci95": [
+        0.325,
+        0.675
+      ],
+      "discordant_gain": 23,
+      "discordant_loss": 3,
+      "exact_p": 0.0001983642578125,
+      "exact_test": "task-cluster sign-flip permutation"
+    }
+  },
+  "handoff_to_final": {
+    "correct_handoff_final_correct": 24,
+    "correct_handoff_final_wrong": 10,
+    "wrong_handoff_final_correct": 0,
+    "wrong_handoff_final_wrong": 6
+  },
+  "route_level": {
+    "n": 40,
+    "full_path_correct": 4,
+    "blocked_correct": 24,
+    "full_path_rate": 0.1,
+    "blocked_rate": 0.6
+  },
+  "blocked_handoff_by_block": [
+    {
+      "step": 1,
+      "n": 40,
+      "local_fidelity_correct": 33,
+      "local_fidelity_rate": 0.825,
+      "true_state_correct": 33,
+      "true_state_rate": 0.825
+    },
+    {
+      "step": 2,
+      "n": 40,
+      "local_fidelity_correct": 34,
+      "local_fidelity_rate": 0.85,
+      "true_state_correct": 27,
+      "true_state_rate": 0.675
+    },
+    {
+      "step": 3,
+      "n": 40,
+      "local_fidelity_correct": 37,
+      "local_fidelity_rate": 0.925,
+      "true_state_correct": 24,
+      "true_state_rate": 0.6
+    }
+  ],
+  "totals": {
+    "full_path": {
+      "calls": 120,
+      "failures": 0,
+      "truncated": 0,
+      "prompt_tokens": 67966,
+      "completion_tokens": 62171,
+      "seconds": 9236.572999999999
+    },
+    "blocked": {
+      "calls": 120,
+      "failures": 0,
+      "truncated": 0,
+      "prompt_tokens": 33285,
+      "completion_tokens": 36041,
+      "seconds": 5071.4630000000025
+    }
+  },
+  "joint_missing_cells": 0,
+  "cell_files": 40
+}

@@ -1,0 +1,25 @@
+{
+  "blind": {
+    "relaxed_joint": 16,
+    "joint_before": 8,
+    "joint_lost_strict": 2,
+    "joint_fixed_strict": 7,
+    "joint_lost_relaxed": 2,
+    "strict_invalid": 5,
+    "embedded": 4,
+    "embedded_correct": 3,
+    "truncated": 1
+  },
+  "shared": {
+    "relaxed_joint": 13,
+    "joint_before": 12,
+    "joint_lost_strict": 3,
+    "joint_fixed_strict": 4,
+    "joint_lost_relaxed": 3,
+    "strict_invalid": 1,
+    "ambiguous_or_absent": 1
+  },
+  "free": {
+    "relaxed_joint": 15
+  }
+}

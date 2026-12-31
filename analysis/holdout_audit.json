@@ -1,0 +1,58 @@
+{
+  "record_set_sha256": "85b7be3039f78dbed17ba263ca33f874df72a87500b682c9f49092e34e093b02",
+  "calls": 1296,
+  "cells": 432,
+  "passed": {
+    "blind": 119,
+    "free": 118,
+    "shared": 124
+  },
+  "substitutions": {
+    "free": {
+      "distinct": 108,
+      "intended_matches_actual": 6,
+      "actual_matches_intended": 2
+    },
+    "shared": {
+      "distinct": 108,
+      "intended_matches_actual": 3,
+      "actual_matches_intended": 2,
+      "tester_matches_actual": 6,
+      "interpreter_matches_intended": 0,
+      "tester_correct_but_actual_substituted": 1
+    },
+    "blind": {
+      "distinct": 108,
+      "intended_matches_actual": 5,
+      "actual_matches_intended": 0,
+      "tester_matches_actual": 1,
+      "interpreter_matches_intended": 0,
+      "tester_correct_but_actual_substituted": 4
+    }
+  },
+  "all_three_wrong": [
+    42
+  ],
+  "complete_pre_or_post_runs": {
+    "excluded_tasks": [
+      4,
+      6,
+      14,
+      25,
+      28,
+      32,
+      38,
+      54,
+      64,
+      68,
+      81,
+      91
+    ],
+    "n": 132,
+    "passed": {
+      "free": 109,
+      "shared": 114,
+      "blind": 111
+    }
+  }
+}

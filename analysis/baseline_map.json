@@ -1,0 +1,228 @@
+{
+  "dev_high": {
+    "bird": {
+      "n": 8,
+      "first_pass": 4,
+      "no_submit": 0,
+      "mean_generated": 1520,
+      "ids": [
+        "bird/california_schools/q24",
+        "bird/financial/q134",
+        "bird/formula_1/q977",
+        "bird/student_club/q1349",
+        "bird/student_club/q1370",
+        "bird/student_club/q1466",
+        "bird/superhero/q735",
+        "bird/toxicology/q317"
+      ]
+    },
+    "cognitive": {
+      "n": 16,
+      "first_pass": 16,
+      "no_submit": 0,
+      "mean_generated": 2209,
+      "ids": [
+        "cognitive/arith_chain/s1_n6",
+        "cognitive/arith_chain/s2_n6",
+        "cognitive/prog_trace/s1_i12_n3",
+        "cognitive/prog_trace/s1_i20_n3",
+        "cognitive/prog_trace/s1_i6_n3",
+        "cognitive/prog_trace/s2_i12_n3",
+        "cognitive/prog_trace/s2_i20_n3",
+        "cognitive/prog_trace/s2_i6_n3",
+        "cognitive/state_trace/s1_n4_a2_l20",
+        "cognitive/state_trace/s1_n4_a2_l50",
+        "cognitive/state_trace/s1_n6_a2_l20",
+        "cognitive/state_trace/s1_n6_a2_l50",
+        "cognitive/state_trace/s2_n4_a2_l20",
+        "cognitive/state_trace/s2_n4_a2_l50",
+        "cognitive/state_trace/s2_n6_a2_l20",
+        "cognitive/state_trace/s2_n6_a2_l50"
+      ]
+    },
+    "evalplus": {
+      "n": 12,
+      "first_pass": 12,
+      "no_submit": 0,
+      "mean_generated": 1662,
+      "ids": [
+        "evalplus/HumanEval/133",
+        "evalplus/HumanEval/140",
+        "evalplus/HumanEval/147",
+        "evalplus/HumanEval/16",
+        "evalplus/HumanEval/38",
+        "evalplus/HumanEval/64",
+        "evalplus/MBPP/127",
+        "evalplus/MBPP/274",
+        "evalplus/MBPP/283",
+        "evalplus/MBPP/471",
+        "evalplus/MBPP/599",
+        "evalplus/MBPP/628"
+      ]
+    },
+    "polyglot": {
+      "n": 20,
+      "first_pass": 10,
+      "no_submit": 0,
+      "mean_generated": 10780,
+      "ids": [
+        "polyglot/cpp/bank-account",
+        "polyglot/cpp/binary-search-tree",
+        "polyglot/cpp/spiral-matrix",
+        "polyglot/cpp/zebra-puzzle",
+        "polyglot/go/food-chain",
+        "polyglot/go/ledger",
+        "polyglot/go/pov",
+        "polyglot/go/two-bucket",
+        "polyglot/javascript/alphametics",
+        "polyglot/javascript/parallel-letter-frequency",
+        "polyglot/javascript/rest-api",
+        "polyglot/javascript/tournament",
+        "polyglot/python/bottle-song",
+        "polyglot/python/variable-length-quantity",
+        "polyglot/python/zebra-puzzle",
+        "polyglot/python/zipper",
+        "polyglot/rust/acronym",
+        "polyglot/rust/nucleotide-codons",
+        "polyglot/rust/ocr-numbers",
+        "polyglot/rust/say"
+      ]
+    },
+    "swebench": {
+      "n": 6,
+      "first_pass": 2,
+      "no_submit": 2,
+      "mean_generated": 14010,
+      "ids": [
+        "swebench/sympy__sympy-14308",
+        "swebench/sympy__sympy-16106",
+        "swebench/sympy__sympy-16988",
+        "swebench/sympy__sympy-17139",
+        "swebench/sympy__sympy-17630",
+        "swebench/sympy__sympy-17655"
+      ]
+    },
+    "terminal_bench2": {
+      "n": 5,
+      "first_pass": 3,
+      "no_submit": 1,
+      "mean_generated": 22220,
+      "ids": [
+        "terminal_bench2/constraints-scheduling",
+        "terminal_bench2/extract-elf",
+        "terminal_bench2/regex-chess",
+        "terminal_bench2/sanitize-git-repo",
+        "terminal_bench2/sparql-university"
+      ]
+    },
+    "terminal_bench": {
+      "n": 15,
+      "first_pass": 11,
+      "no_submit": 1,
+      "mean_generated": 7496,
+      "ids": [
+        "terminal_bench/analyze-access-logs",
+        "terminal_bench/bank-trans-filter",
+        "terminal_bench/cpp-compatibility",
+        "terminal_bench/cross-entropy-method",
+        "terminal_bench/flood-monitoring-basic",
+        "terminal_bench/grid-pattern-transform",
+        "terminal_bench/hello-world",
+        "terminal_bench/heterogeneous-dates",
+        "terminal_bench/log-summary",
+        "terminal_bench/logistic-regression-divergence",
+        "terminal_bench/pandas-etl",
+        "terminal_bench/pandas-sql-query",
+        "terminal_bench/recover-accuracy-log",
+        "terminal_bench/schedule-vacation",
+        "terminal_bench/sparql-professors-universities"
+      ]
+    }
+  },
+  "split_team4_comm": {
+    "cognitive": {
+      "n": 8,
+      "first_pass": 4,
+      "no_submit": 4,
+      "mean_generated": 10483,
+      "ids": [
+        "cognitive/split_facts/s1_n8_m1000003",
+        "cognitive/split_facts/s2_n8_m1000003",
+        "cognitive/split_facts/s3_n8_m1000003",
+        "cognitive/split_facts/s4_n12_m1000003",
+        "cognitive/split_pipeline/s1_steps8",
+        "cognitive/split_pipeline/s2_steps8",
+        "cognitive/split_pipeline/s3_steps12",
+        "cognitive/split_pipeline/s4_steps12"
+      ]
+    }
+  },
+  "split_team4_nocomm": {
+    "cognitive": {
+      "n": 4,
+      "first_pass": 0,
+      "no_submit": 0,
+      "mean_generated": 4901,
+      "ids": [
+        "cognitive/split_facts/s1_n8_m1000003",
+        "cognitive/split_facts/s2_n8_m1000003",
+        "cognitive/split_facts/s3_n8_m1000003",
+        "cognitive/split_facts/s4_n12_m1000003"
+      ]
+    }
+  },
+  "split_pipeline_team15": {
+    "cognitive": {
+      "n": 4,
+      "first_pass": 4,
+      "no_submit": 0,
+      "mean_generated": 9398,
+      "ids": [
+        "cognitive/split_pipeline/s1_steps8",
+        "cognitive/split_pipeline/s2_steps8",
+        "cognitive/split_pipeline/s3_steps12",
+        "cognitive/split_pipeline/s4_steps12"
+      ]
+    }
+  },
+  "split_single": {
+    "cognitive": {
+      "n": 8,
+      "first_pass": 8,
+      "no_submit": 0,
+      "mean_generated": 1413,
+      "ids": [
+        "cognitive/split_facts/s1_n8_m1000003",
+        "cognitive/split_facts/s2_n8_m1000003",
+        "cognitive/split_facts/s3_n8_m1000003",
+        "cognitive/split_facts/s4_n12_m1000003",
+        "cognitive/split_pipeline/s1_steps8",
+        "cognitive/split_pipeline/s2_steps8",
+        "cognitive/split_pipeline/s3_steps12",
+        "cognitive/split_pipeline/s4_steps12"
+      ]
+    }
+  },
+  "r3b_team4_shared": {
+    "polyglot": {
+      "n": 3,
+      "first_pass": 0,
+      "no_submit": 2,
+      "mean_generated": 25575,
+      "ids": [
+        "polyglot/javascript/parallel-letter-frequency",
+        "polyglot/javascript/rest-api",
+        "polyglot/rust/acronym"
+      ]
+    },
+    "terminal_bench": {
+      "n": 1,
+      "first_pass": 0,
+      "no_submit": 1,
+      "mean_generated": 36537,
+      "ids": [
+        "terminal_bench/cross-entropy-method"
+      ]
+    }
+  }
+}

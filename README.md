@@ -1,6 +1,8 @@
 # OnlyBrains
 
-When does splitting a reasoning task help a small model? On 48 paired tasks with two independent ten-step paths, a single solver got **7/48** right. Specialists followed by a model integrator got **8/48**. Keeping both specialists’ answers directly got **30/48**.
+OnlyBrains studies how far a small model can go on intrinsic cognition alone. With every external execution ability, dynamic observation and environment feedback removed, it keeps only static materials, memory and peer communication, and asks what complexity of work the model can still finish, where the capability limits, failure modes and transferable regularities lie. It is not a claim that models do not need tools, nor that multi-agent beats single-agent; splitting, messaging and handoff are later-stage means, not the definition of the project. This is a research repository, and what ships here is the offline-reproducible assets of those stage experiments.
+
+One headline result: on 48 paired tasks with two independent ten-step paths, a single solver got **7/48** right. Specialists followed by a model integrator got **8/48**. Keeping both specialists’ answers directly got **30/48**.
 
 The two specialist arms sampled separately. Within the integration arm, 23 answers were already correct. The integrator spoiled 19 and fixed 4. [Inspect the handoffs](analysis/handoff_audit.json) · [研究看板](DASHBOARD.md) · [Findings](findings/FRONTIER.md)
 

@@ -8,15 +8,11 @@ The two specialist arms sampled separately. Within the integration arm, 23 answe
 
 ## Reproduce the result
 
-Use Python 3.11+ on Linux. No GPU, model, API key or inference service is required. Download the [v1.0.0 research bundle](https://github.com/ZisIsNotZis/onlybrains/releases/tag/v1.0.0) or run these commands in an empty directory.
+Use Python 3.11+ on Linux. No GPU, model, API key or inference service is required. Clone the research repository and run the audit from its root.
 
 ```sh
-base=https://github.com/ZisIsNotZis/onlybrains/releases/download/v1.0.0
-curl -fLO "$base/onlybrains-v1.0.0.tar.gz"
-curl -fLO "$base/SHA256SUMS"
-sha256sum -c SHA256SUMS
-tar xzf onlybrains-v1.0.0.tar.gz
-cd onlybrains-v1.0.0
+git clone https://github.com/ZisIsNotZis/onlybrains.git
+cd onlybrains
 python3 -m venv .venv
 .venv/bin/python -m pip install requests
 .venv/bin/python scripts/ob_replay.py
